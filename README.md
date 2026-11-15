@@ -1,5 +1,7 @@
 # BacAlarm Reproducibility Artifact
 
+**Paper:** Yanjing Yang, He Zhang, Bohan Liu, Jinwei Xu, Jinghao Hu, Liming Dong, Zhewen Mao, and Dongxue Pan. [BacAlarm: Mining and Simulating Composite API Traffic to Prevent Broken Access Control Violations](https://arxiv.org/abs/2512.19997v1), arXiv:2512.19997v1.
+
 This repository contains the unpacked artifact for **BacAlarm: Mining and Simulating Composite API Traffic to Detect Access-Control Violations**. The layout follows the three phases and five research questions in the current manuscript.
 
 ## Artifact map

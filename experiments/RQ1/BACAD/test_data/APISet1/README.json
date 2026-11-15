@@ -1,0 +1,74 @@
+{
+  "platform": "Humhub",
+  "description": "The APIs in this APISet center around space and comment operations. Logged-in users (either administrators or ordinary users) can view the list of all spaces, access specific space pages, and view additional space-related information. They can also perform interactive operations such as liking and canceling likes on comments within space pages. For posting comments, administrators can do so at any time, while ordinary users must be space members (or have higher privileges). When it comes to editing comments, administrators can handle any comment, whereas ordinary users can only modify their own.",
+  "roles": [
+    "admin",
+    "ordinary_user",
+    "unlogged_in_user"
+  ],
+  "apis": [
+    {
+      "api_id": "API_5",
+      "name": "ListSpaces",
+      "description": "View the list of all spaces",
+      "access_control": "Logged-in users (admin or ordinary_user)",
+      "preconditions": "None",
+      "postconditions": "On the space list page",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_8",
+      "name": "AccessSpace",
+      "description": "Access the page of a certain space",
+      "access_control": "Logged-in users (admin or ordinary_user)",
+      "preconditions": "On the space list page",
+      "postconditions": "On the page of a certain space",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_39",
+      "name": "ViewSpaceMeta",
+      "description": "View additional space-related information",
+      "access_control": "Logged-in users (admin or ordinary_user)",
+      "preconditions": "On the page of a certain space",
+      "postconditions": "On the page of a certain space",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_117",
+      "name": "LikeComment",
+      "description": "Like a specific comment",
+      "access_control": "Logged-in users (admin or ordinary_user)",
+      "preconditions": "On the page of a certain space",
+      "postconditions": "On the page of a certain space",
+      "category": "Interaction"
+    },
+    {
+      "api_id": "API_120",
+      "name": "CancelLike",
+      "description": "Cancel a previously made like",
+      "access_control": "Logged-in users (admin or ordinary_user)",
+      "preconditions": "On the page of a certain space",
+      "postconditions": "On the page of a certain space",
+      "category": "Interaction"
+    },
+    {
+      "api_id": "API_131",
+      "name": "PostComment",
+      "description": "Post a new comment in a space",
+      "access_control": "Admins can always use; ordinary users must be space members (or higher)",
+      "preconditions": "On the page of a certain space",
+      "postconditions": "On the page of a certain space",
+      "category": "Write"
+    },
+    {
+      "api_id": "API_134",
+      "name": "EditComment",
+      "description": "Modify the content of a comment in a space",
+      "access_control": "Admins can edit any comment; ordinary users can only edit their own",
+      "preconditions": "On the page of a certain space",
+      "postconditions": "On the page of a certain space",
+      "category": "Write"
+    }
+  ]
+}

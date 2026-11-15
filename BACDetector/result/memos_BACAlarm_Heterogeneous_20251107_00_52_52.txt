@@ -1,0 +1,9 @@
+Heterogeneous 测试结果
+              precision    recall  f1-score   support
+
+           0     1.0000    0.0877    0.1613       661
+           1     0.1706    1.0000    0.2914       124
+
+    accuracy                         0.2318       785
+   macro avg     0.5853    0.5439    0.2264       785
+weighted avg     0.8690    0.2318    0.1819       785

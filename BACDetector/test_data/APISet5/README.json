@@ -1,0 +1,74 @@
+{
+  "platform": "Humhub",
+  "description": "The APIs in this APISet of the Humhub social networking platform are mainly related to space operations, user notifications, and module management. Logged - in users, including admins and ordinary users, can view the list of all spaces and access specific space pages. Once on a space page, admins can always search for and invite people to the space, while ordinary users who are space members (or have higher privileges) can also perform these actions. Both types of logged - in users can view the list of notification information. Regarding module management, only admins have the privilege to access the module management page and query for module updates, which ordinary users are not allowed to do.",
+  "roles": [
+    "admin",
+    "ordinary_user",
+    "unlogged_in_user"
+  ],
+  "apis": [
+    {
+      "api_id": "API_5",
+      "name": "ListSpaces",
+      "description": "View the list of all spaces",
+      "access_control": "Logged-in users (admin or ordinary_user)",
+      "preconditions": "None",
+      "postconditions": "On the space list page",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_8",
+      "name": "AccessSpace",
+      "description": "Access the page of a certain space",
+      "access_control": "Logged-in users (admin or ordinary_user)",
+      "preconditions": "On the space list page",
+      "postconditions": "On the page of a certain space",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_107",
+      "name": "SearchingPeopleToInviteToSpace",
+      "description": "Search for members that can be invited to a certain space according to keywords",
+      "access_control": "Admins can always use; ordinary users must be space members (or higher)",
+      "preconditions": "On the page of a certain space",
+      "postconditions": "On the inviting page of a certain space",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_155",
+      "name": "InvitingPeopleToSpace",
+      "description": "Invite new members to a certain space",
+      "access_control": "Admins can always use; ordinary users must be space members (or higher)",
+      "preconditions": "On the inviting page of a certain space",
+      "postconditions": "On the page of a certain space",
+      "category": "Interaction"
+    },
+    {
+      "api_id": "API_84",
+      "name": "ViewNotifications",
+      "description": "View the list of notification information",
+      "access_control": "Logged-in users (admin or ordinary_user)",
+      "preconditions": "None",
+      "postconditions": "Still on the page before calling this API",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_19",
+      "name": "AccessModuleManagePage",
+      "description": "View the module management page of the platform",
+      "access_control": "Admins can always use; ordinary users can never use",
+      "preconditions": "None",
+      "postconditions": "On the module management page",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_41",
+      "name": "QueryForModuleUpdates",
+      "description": "Access the module available update page of the platform",
+      "access_control": "Admins can always use; ordinary users can never use",
+      "preconditions": "On the module management page",
+      "postconditions": "On the module management page",
+      "category": "Read"
+    }
+  ]
+}

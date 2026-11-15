@@ -1,0 +1,3 @@
+BACADRandomForest 测试结果
+P=1.0 R=0.32 ACC=0.932 F1=0.4848 MCC=0.5455 AUC=0.66 
+

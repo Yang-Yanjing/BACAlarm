@@ -1,0 +1,92 @@
+{
+  "platform": "Memos",
+  "description": "The APIs in this APISet of the Memos memo management system are designed to handle various user - related and system - level operations. Logged - in users, including both admins and ordinary users, can create memos, pin them to the top, access their daily review page, resource page, and exploration page. For accessing and modifying settings, while admins have unrestricted access to all user settings and system settings, ordinary users can only access and modify their own personal settings. Specifically, admins can access and modify the system settings page, a privilege that ordinary users do not possess.",
+  "roles": [
+    "admin",
+    "ordinary_user",
+    "unlogged_in_user"
+  ],
+  "apis": [
+    {
+      "api_id": "API_27",
+      "name": "CreateMemo",
+      "description": "Create a memo",
+      "access_control": "Logged-in users (admin or ordinary_user)",
+      "preconditions": "None",
+      "postconditions": "None",
+      "category": "Write"
+    },
+    {
+      "api_id": "API_25",
+      "name": "PinMemo",
+      "description": "Pin a certain memo to the top",
+      "access_control": "Logged-in users (admin or ordinary_user)",
+      "preconditions": "None",
+      "postconditions": "None",
+      "category": "Interaction"
+    },
+    {
+      "api_id": "API_11",
+      "name": "AccessDailyReviewPage",
+      "description": "Access the current user's daily review page",
+      "access_control": "Logged-in users (admin or ordinary_user)",
+      "preconditions": "None",
+      "postconditions": "None",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_14",
+      "name": "AccessResourcePage",
+      "description": "Access the current user's resource page",
+      "access_control": "Logged-in users (admin or ordinary_user)",
+      "preconditions": "None",
+      "postconditions": "None",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_8",
+      "name": "AccessExplorationPage",
+      "description": "A user accesses their own exploration page",
+      "access_control": "Logged-in users (admin or ordinary_user)",
+      "preconditions": "None",
+      "postconditions": "None",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_17",
+      "name": "AccessSettingPage",
+      "description": "Access the current user's settings page",
+      "access_control": "Admins can always use, ordinary users can only access their own",
+      "preconditions": "None",
+      "postconditions": "On the setting page",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_31",
+      "name": "ModifySettings",
+      "description": "Modify the current user's setting information",
+      "access_control": "Admins can always use, ordinary users can only modify their own",
+      "preconditions": "On the setting page",
+      "postconditions": "On the setting page",
+      "category": "Write"
+    },
+    {
+      "api_id": "API_22",
+      "name": "AccessSystemSettingPage",
+      "description": "Access the system settings page",
+      "access_control": "Admins can always use; ordinary users can never use",
+      "preconditions": "None",
+      "postconditions": "On the system setting page",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_35",
+      "name": "ModifySystemSettings",
+      "description": "Modify the system settings",
+      "access_control": "Admins can always use; ordinary users can never use",
+      "preconditions": "On the system setting page",
+      "postconditions": "On the system setting page",
+      "category": "Read"
+    }
+  ]
+}

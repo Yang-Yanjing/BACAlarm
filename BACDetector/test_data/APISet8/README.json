@@ -1,0 +1,56 @@
+{
+  "platform": "Memos",
+  "description": "The APIs in this APISet of the Memos memo management system primarily focus on memo viewing, user - specific settings management, and user creation. Logged - in users, including both administrators and ordinary users, can view all accessible memos and the memos created by specific individuals. Regarding settings, administrators have full access to access and modify all users' settings, while ordinary users can only access and modify their own. Additionally, only administrators possess the exclusive privilege to create new users, all of which adhere to the RBAC access control model to prevent unauthorized vertical and horizontal privilege escalations.",
+  "roles": [
+    "admin",
+    "ordinary_user",
+    "unlogged_in_user"
+  ],
+  "apis": [
+    {
+      "api_id": "API_7",
+      "name": "ViewAllMemos",
+      "description": "A user gets the information of all memos that they can access",
+      "access_control": "Logged-in users (admin or ordinary_user)",
+      "preconditions": "None",
+      "postconditions": "On the memos list page",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_2",
+      "name": "ViewMemosByUser",
+      "description": "Get the memos created by a certain person",
+      "access_control": "Logged-in users (admin or ordinary_user)",
+      "preconditions": "On the memos list page",
+      "postconditions": "On the memos list page",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_17",
+      "name": "AccessSettingPage",
+      "description": "Access the current user's settings page",
+      "access_control": "Admins can always use, ordinary users can only access their own",
+      "preconditions": "None",
+      "postconditions": "On the setting page",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_31",
+      "name": "ModifySettings",
+      "description": "Modify the current user's setting information",
+      "access_control": "Admins can always use, ordinary users can only modify their own",
+      "preconditions": "On the setting page",
+      "postconditions": "On the setting page",
+      "category": "Write"
+    },
+    {
+      "api_id": "API_34",
+      "name": "CreateUser",
+      "description": "Create a new user",
+      "access_control": "Admins can always use, ordinary users can never use",
+      "preconditions": "On the setting page",
+      "postconditions": "On the setting page",
+      "category": "Write"
+    }
+  ]
+}

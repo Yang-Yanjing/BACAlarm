@@ -1,0 +1,83 @@
+{
+  "platform": "Memos",
+  "description": "The APIs in this APISet of the Memos memo management system cover different aspects of memo and resource management. Admins have broader access rights, being able to view detailed information of any memo, create new users, and access and modify all settings. Logged-in ordinary users can view their own memos, all accessible memos, memos created by specific people, access their resource page, view certain resources, create labels, and access their own settings page. The access control follows the RBAC model, with unauthorized situations including vertical and horizontal privilege escalations, ensuring proper management and security within the system.",
+  "roles": [
+    "admin",
+    "ordinary_user",
+    "unlogged_in_user"
+  ],
+  "apis": [
+    {
+      "api_id": "API_0",
+      "name": "ViewDetailsOfMemo",
+      "description": "Get the detailed information of a certain memo by its number",
+      "access_control": "Admins can always use, ordinary users can only view their own memos or public memos",
+      "preconditions": "None",
+      "postconditions": "None",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_7",
+      "name": "ViewAllMemos",
+      "description": "A user gets the information of all memos that they can access",
+      "access_control": "Logged-in users (admin or ordinary_user)",
+      "preconditions": "None",
+      "postconditions": "On the memos list page",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_2",
+      "name": "ViewMemosByUser",
+      "description": "Get the memos created by a certain person",
+      "access_control": "Logged-in users (admin or ordinary_user)",
+      "preconditions": "On the memos list page",
+      "postconditions": "On the memos list page",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_13",
+      "name": "AccessResourcePage",
+      "description": "Access the current user's resource page",
+      "access_control": "Logged-in users (admin or ordinary_user)",
+      "preconditions": "None",
+      "postconditions": "On the resource page",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_3",
+      "name": "ViewCertainResource",
+      "description": "View a certain resource by its number",
+      "access_control": "Logged-in users (admin or ordinary_user)",
+      "preconditions": "On the resource page",
+      "postconditions": "On the resource page",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_29",
+      "name": "CreateLabel",
+      "description": "Create a label",
+      "access_control": "Logged-in users (admin or ordinary_user)",
+      "preconditions": "None",
+      "postconditions": "None",
+      "category": "Write"
+    },
+    {
+      "api_id": "API_17",
+      "name": "AccessSettingPage",
+      "description": "Access the current user's settings page",
+      "access_control": "Admins can always use, ordinary users can only access their own",
+      "preconditions": "None",
+      "postconditions": "On the setting page",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_34",
+      "name": "CreateUser",
+      "description": "Create a new user",
+      "access_control": "Admins can always use, ordinary users can never use",
+      "preconditions": "On the setting page",
+      "postconditions": "On the setting page",
+      "category": "Write"
+    }
+  ]
+}

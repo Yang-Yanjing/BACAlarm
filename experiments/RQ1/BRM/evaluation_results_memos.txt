@@ -1,0 +1,86 @@
+Evaluation Results (User-Level):
+
+File: APISet6_Exploited.csv
+  [Threshold-based]
+    Accuracy:  0.2857
+    Precision: 0.2857
+    Recall:    1.0000
+    F1 Score:  0.4444
+    MCC:       0.0000
+  [Top-50 based]
+    Accuracy:  0.2286
+    Precision: 0.1600
+    Recall:    0.4000
+    F1 Score:  0.2286
+    MCC:       -0.4400
+
+File: APISet6_Malicious.csv
+  [Threshold-based]
+    Accuracy:  0.1000
+    Precision: 0.1000
+    Recall:    1.0000
+    F1 Score:  0.1818
+    MCC:       0.0000
+  [Top-50 based]
+    Accuracy:  0.8600
+    Precision: 0.3000
+    Recall:    0.3000
+    F1 Score:  0.3000
+    MCC:       0.2222
+
+File: APISet7_Exploited.csv
+  [Threshold-based]
+    Accuracy:  0.2857
+    Precision: 0.2857
+    Recall:    1.0000
+    F1 Score:  0.4444
+    MCC:       0.0000
+  [Top-50 based]
+    Accuracy:  0.5143
+    Precision: 0.3600
+    Recall:    0.9000
+    F1 Score:  0.5143
+    MCC:       0.2600
+
+File: APISet7_Malicious.csv
+  [Threshold-based]
+    Accuracy:  0.2857
+    Precision: 0.2857
+    Recall:    1.0000
+    F1 Score:  0.4444
+    MCC:       0.0000
+  [Top-50 based]
+    Accuracy:  0.7429
+    Precision: 0.5600
+    Recall:    0.4667
+    F1 Score:  0.5091
+    MCC:       0.3394
+
+File: APISet8_Exploited.csv
+  [Threshold-based]
+    Accuracy:  0.2857
+    Precision: 0.2857
+    Recall:    1.0000
+    F1 Score:  0.4444
+    MCC:       0.0000
+  [Top-50 based]
+    Accuracy:  0.3714
+    Precision: 0.2600
+    Recall:    0.6500
+    F1 Score:  0.3714
+    MCC:       -0.0900
+
+File: APISet8_Malicious.csv
+  [Threshold-based]
+    Accuracy:  0.1000
+    Precision: 0.1000
+    Recall:    1.0000
+    F1 Score:  0.1818
+    MCC:       0.0000
+  [Top-50 based]
+    Accuracy:  0.8160
+    Precision: 0.0800
+    Recall:    0.0800
+    F1 Score:  0.0800
+    MCC:       -0.0222
+

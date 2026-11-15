@@ -1,0 +1,13 @@
+-r core.txt
+beautifulsoup4
+browsermob-proxy
+dashscope
+drain3
+fasttext
+gensim
+openai
+openpyxl
+python-dateutil
+requests
+selenium
+wordninja

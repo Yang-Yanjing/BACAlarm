@@ -1,0 +1,101 @@
+{
+  "platform": "Humhub",
+  "description": "The APIs in this APISet in the Humhub social networking platform mainly focus on operations related to spaces, user information, and notifications. Logged-in users, including both admins and ordinary users, can view the list of all spaces, access the page of a certain space, view the list of all people on the platform, and view the list of notification information. Admins can always access the user editing page, the username editing page, the space setting page, the space security setting page, the module management page, and the module purchase page. Ordinary users can only view their own basic editing page and username editing page. To access the space setting page and the space security setting page, ordinary users must be the creator or super-administrator of the space. And only admins can use the module management page and the module purchase page.",
+  "roles": [
+    "admin",
+    "ordinary_user",
+    "unlogged_in_user"
+  ],
+  "apis": [
+    {
+      "api_id": "API_5",
+      "name": "ListSpaces",
+      "description": "View the list of all spaces",
+      "access_control": "Logged-in users (admin or ordinary_user)",
+      "preconditions": "None",
+      "postconditions": "On the space list page",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_8",
+      "name": "AccessSpace",
+      "description": "Access the page of a certain space",
+      "access_control": "Logged-in users (admin or ordinary_user)",
+      "preconditions": "On the space list page",
+      "postconditions": "On the page of a certain space",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_6",
+      "name": "ViewPeopleList",
+      "description": "View the list of all people on the platform",
+      "access_control": "Logged-in users (admin or ordinary_user)",
+      "preconditions": "None",
+      "postconditions": "On the people list page",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_2",
+      "name": "ViewUserEditingPage",
+      "description": "Users view the basic editing page of their own accounts",
+      "access_control": "Admins can always use, ordinary users can only view their own",
+      "preconditions": "None",
+      "postconditions": "On the basic editing page",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_14",
+      "name": "ViewUnameEditingPage",
+      "description": "Users access the username editing page of their own accounts",
+      "access_control": "Admins can always use, ordinary users can only view their own",
+      "preconditions": "On the basic editing page",
+      "postconditions": "On the uname editing page",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_84",
+      "name": "ViewNotifications",
+      "description": "View the list of notification information",
+      "access_control": "Logged-in users (admin or ordinary_user)",
+      "preconditions": "None",
+      "postconditions": "Still on the page before calling this API",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_34",
+      "name": "AccessSpaceManagement",
+      "description": "Access the space setting page of a certain space",
+      "access_control": "Admins can always use; ordinary users must be creator or super-administrator of the space",
+      "preconditions": "On the page of a certain space",
+      "postconditions": "On the space setting page of a certain space",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_35",
+      "name": "AccessSpaceSecurityManagement",
+      "description": "Access the space security setting page of a certain space",
+      "access_control": "Admins can always use; ordinary users must be creator or super-administrator of the space",
+      "preconditions": "On the space setting page of a certain space",
+      "postconditions": "On the space security setting page of a certain space",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_19",
+      "name": "AccessModuleManagePage",
+      "description": "View the module management page of the platform",
+      "access_control": "Admins can always use; ordinary users can never use",
+      "preconditions": "None",
+      "postconditions": "On the module management page",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_40",
+      "name": "QueryForModulePurchase",
+      "description": "Access the module purchase page of the platform",
+      "access_control": "Admins can always use; ordinary users can never use",
+      "preconditions": "On the module management page",
+      "postconditions": "On the module management page",
+      "category": "Read"
+    }
+  ]
+}

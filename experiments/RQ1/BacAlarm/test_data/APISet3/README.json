@@ -1,0 +1,92 @@
+{
+  "platform": "Humhub",
+  "description": "The APIs in this APISet of the Humhub social networking platform are primarily centered around space - related operations. Logged - in users, whether admins or ordinary users, can view the list of all spaces, search for spaces by keywords, access individual space pages. Once on a space page, both admins and ordinary users who are space members (or have higher privileges) can post comments, invite others to the space, and quit the space. Admins have unrestricted access to these actions, while ordinary users are subject to certain role - based conditions. For comment management, admins can edit any comment, and ordinary users can only edit their own. Additionally, only admins and ordinary users who are the creators or super - administrators of a space can access the space's setting page and its advanced setting page for management - related operations.",
+  "roles": [
+    "admin",
+    "ordinary_user",
+    "unlogged_in_user"
+  ],
+  "apis": [
+    {
+      "api_id": "API_5",
+      "name": "ListSpaces",
+      "description": "View the list of all spaces",
+      "access_control": "Logged-in users (admin or ordinary_user)",
+      "preconditions": "None",
+      "postconditions": "On the space list page",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_100",
+      "name": "SearchSpaces",
+      "description": "Search for relevant spaces according to keywords from all spaces",
+      "access_control": "Logged-in users (admin or ordinary_user)",
+      "preconditions": "On the space list page",
+      "postconditions": "On the space list page",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_8",
+      "name": "AccessSpace",
+      "description": "Access the page of a certain space",
+      "access_control": "Logged-in users (admin or ordinary_user)",
+      "preconditions": "On the space list page",
+      "postconditions": "On the page of a certain space",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_131",
+      "name": "PostComment",
+      "description": "Post a new comment in a space",
+      "access_control": "Admins can always use; ordinary users must be space members (or higher)",
+      "preconditions": "On the page of a certain space",
+      "postconditions": "On the page of a certain space",
+      "category": "Write"
+    },
+    {
+      "api_id": "API_134",
+      "name": "EditComment",
+      "description": "Modify the content of a comment in a space",
+      "access_control": "Admins can edit any comment; ordinary users can only edit their own",
+      "preconditions": "On the page of a certain space",
+      "postconditions": "On the page of a certain space",
+      "category": "Write"
+    },
+    {
+      "api_id": "API_107",
+      "name": "InvitePeopleToSpace",
+      "description": "Search for members that can be invited to a certain space according to keywords",
+      "access_control": "Admins can always use; ordinary users must be space members (or higher)",
+      "preconditions": "On the page of a certain space",
+      "postconditions": "On the page of a certain space",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_129",
+      "name": "QuitSpace",
+      "description": "Quit from a space (no longer be a member of the space)",
+      "access_control": "Admins can always use; ordinary users must be space members (or higher)",
+      "preconditions": "On the page of a certain space",
+      "postconditions": "On the page of a certain space",
+      "category": "Interaction"
+    },
+    {
+      "api_id": "API_34",
+      "name": "AccessSpaceManagement",
+      "description": "Access the space setting page of a certain space",
+      "access_control": "Admins can always use; ordinary users must be creator or super-administrator of the space",
+      "preconditions": "On the page of a certain space",
+      "postconditions": "On the space setting page of a certain space",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_63",
+      "name": "AccessAdvancedSpaceManagement",
+      "description": "Access the advanced setting page of a certain space",
+      "access_control": "Admins can always use; ordinary users must be creator or super-administrator of the space",
+      "preconditions": "On the space setting page of a certain space",
+      "postconditions": "On the space advanced setting page of a certain space",
+      "category": "Read"
+    }
+  ]
+}

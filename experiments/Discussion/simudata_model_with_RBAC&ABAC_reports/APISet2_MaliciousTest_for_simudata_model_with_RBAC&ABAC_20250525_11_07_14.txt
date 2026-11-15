@@ -1,0 +1,210 @@
+
+
+
+ qwen AE_CNN
+P=0.9024 R=0.74 ACC=0.966 F1=0.8132 MCC=0.7994 FPR=0.0089
+
+
+
+
+ qwen AE_MLP
+P=0.9024 R=0.74 ACC=0.966 F1=0.8132 MCC=0.7994 FPR=0.0089
+
+
+
+
+ qwen GANomaly
+P=0.9024 R=0.74 ACC=0.966 F1=0.8132 MCC=0.7994 FPR=0.0089
+
+
+
+
+ qwen RandomForest
+P=1.0 R=1.0 ACC=1.0 F1=1.0 MCC=1.0 FPR=0.0
+
+
+
+
+ qwen VAE_CNN
+P=0.3774 R=0.8 ACC=0.848 F1=0.5128 MCC=0.4795 FPR=0.1467
+
+
+
+
+ qwen XGBoost
+P=1.0 R=0.56 ACC=0.956 F1=0.7179 MCC=0.7307 FPR=0.0
+
+
+
+
+ qwen AdaptiveVoting
+P=1.0 R=0.6 ACC=0.96 F1=0.75 MCC=0.7579 FPR=0.0
+
+
+
+
+ deepseek AE_CNN
+P=0.9474 R=0.72 ACC=0.968 F1=0.8182 MCC=0.8101 FPR=0.0044
+
+
+
+
+ deepseek AE_MLP
+P=0.9444 R=0.68 ACC=0.964 F1=0.7907 MCC=0.784 FPR=0.0044
+
+
+
+
+ deepseek GANomaly
+P=0.9474 R=0.72 ACC=0.968 F1=0.8182 MCC=0.8101 FPR=0.0044
+
+
+
+
+ deepseek RandomForest
+P=1.0 R=0.96 ACC=0.996 F1=0.9796 MCC=0.9776 FPR=0.0
+
+
+
+
+ deepseek VAE_CNN
+P=0.4158 R=0.84 ACC=0.866 F1=0.5563 MCC=0.5297 FPR=0.1311
+
+
+
+
+ deepseek XGBoost
+P=1.0 R=0.88 ACC=0.988 F1=0.9362 MCC=0.9319 FPR=0.0
+
+
+
+
+ deepseek AdaptiveVoting
+P=1.0 R=0.94 ACC=0.994 F1=0.9691 MCC=0.9663 FPR=0.0
+
+
+
+
+ gpt AE_CNN
+P=0.9706 R=0.66 ACC=0.964 F1=0.7857 MCC=0.7839 FPR=0.0022
+
+
+
+
+ gpt AE_MLP
+P=0.9688 R=0.62 ACC=0.96 F1=0.7561 MCC=0.7572 FPR=0.0022
+
+
+
+
+ gpt GANomaly
+P=0.9688 R=0.62 ACC=0.96 F1=0.7561 MCC=0.7572 FPR=0.0022
+
+
+
+
+ gpt RandomForest
+P=1.0 R=0.98 ACC=0.998 F1=0.9899 MCC=0.9889 FPR=0.0
+
+
+
+
+ gpt VAE_CNN
+P=0.46 R=0.92 ACC=0.884 F1=0.6133 MCC=0.6 FPR=0.12
+
+
+
+
+ gpt XGBoost
+P=1.0 R=1.0 ACC=1.0 F1=1.0 MCC=1.0 FPR=0.0
+
+
+
+
+ gpt AdaptiveVoting
+P=1.0 R=1.0 ACC=1.0 F1=1.0 MCC=1.0 FPR=0.0
+
+
+
+
+ llama AE_CNN
+P=0.9024 R=0.74 ACC=0.966 F1=0.8132 MCC=0.7994 FPR=0.0089
+
+
+
+
+ llama AE_MLP
+P=0.925 R=0.74 ACC=0.968 F1=0.8222 MCC=0.8109 FPR=0.0067
+
+
+
+
+ llama GANomaly
+P=0.925 R=0.74 ACC=0.968 F1=0.8222 MCC=0.8109 FPR=0.0067
+
+
+
+
+ llama RandomForest
+P=1.0 R=0.92 ACC=0.992 F1=0.9583 MCC=0.9549 FPR=0.0
+
+
+
+
+ llama VAE_CNN
+P=0.3883 R=0.8 ACC=0.854 F1=0.5229 MCC=0.4896 FPR=0.14
+
+
+
+
+ llama XGBoost
+P=0.3718 R=0.58 ACC=0.86 F1=0.4531 MCC=0.3895 FPR=0.1089
+
+
+
+
+ llama AdaptiveVoting
+P=0.3947 R=0.6 ACC=0.868 F1=0.4762 MCC=0.4159 FPR=0.1022
+
+
+
+
+ o1 AE_CNN
+P=0.9474 R=0.72 ACC=0.968 F1=0.8182 MCC=0.8101 FPR=0.0044
+
+
+
+
+ o1 AE_MLP
+P=0.9706 R=0.66 ACC=0.964 F1=0.7857 MCC=0.7839 FPR=0.0022
+
+
+
+
+ o1 GANomaly
+P=0.9474 R=0.72 ACC=0.968 F1=0.8182 MCC=0.8101 FPR=0.0044
+
+
+
+
+ o1 RandomForest
+P=1.0 R=0.88 ACC=0.988 F1=0.9362 MCC=0.9319 FPR=0.0
+
+
+
+
+ o1 VAE_CNN
+P=0.42 R=0.84 ACC=0.868 F1=0.56 MCC=0.5333 FPR=0.1289
+
+
+
+
+ o1 XGBoost
+P=1.0 R=0.9 ACC=0.99 F1=0.9474 MCC=0.9435 FPR=0.0
+
+
+
+
+ o1 AdaptiveVoting
+P=1.0 R=0.9 ACC=0.99 F1=0.9474 MCC=0.9435 FPR=0.0
+

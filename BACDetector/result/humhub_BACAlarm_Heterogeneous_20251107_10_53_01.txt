@@ -1,0 +1,3 @@
+Heterogeneous 测试结果
+P=1.0 R=0.42 ACC=0.942 F1=0.5915 MCC=0.6281 AUC=0.71 
+

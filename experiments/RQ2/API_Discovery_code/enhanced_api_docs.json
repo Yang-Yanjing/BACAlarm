@@ -1,0 +1,1295 @@
+[
+    {
+        "host": "111.229.33.190:8081",
+        "api_groups": [
+            {
+                "group_id": 100,
+                "primary_path": "http://111.229.33.190:8081/space/spaces",
+                "methods": {
+                    "GET": {
+                        "parameters": {
+                            "_pjax": {
+                                "examples": [
+                                    "#layout-content",
+                                    "#layout-content",
+                                    "#layout-content"
+                                ],
+                                "frequency": 0.5080906148867314,
+                                "confidence": 0.001719976525463069,
+                                "required": false
+                            }
+                        },
+                        "request_body": {
+                            "has_body": false
+                        },
+                        "examples": [
+                            {
+                                "index": 0,
+                                "path": "http://111.229.33.190:8081/space/spaces",
+                                "parameters": {},
+                                "confidence": "low",
+                                "similarity": 0.8524338603019714
+                            },
+                            {
+                                "index": 4,
+                                "path": "http://111.229.33.190:8081/space/spaces",
+                                "parameters": {},
+                                "confidence": "low",
+                                "similarity": 0.8524338603019714
+                            },
+                            {
+                                "index": 10,
+                                "path": "http://111.229.33.190:8081/space/spaces",
+                                "parameters": {},
+                                "confidence": "low",
+                                "similarity": 0.8524338603019714
+                            }
+                        ]
+                    }
+                },
+                "similar_paths": [
+                    "http://111.229.33.190:8081/space/spaces"
+                ],
+                "example_count": 618,
+                "quality_metrics": {
+                    "size": 618,
+                    "similarity_score": 0.8524338603019714,
+                    "method_consistency": 1.0,
+                    "parameter_consistency": 0.0,
+                    "overall_quality": 0.6174779534339905
+                },
+                "cluster_type": "DAEGC"
+            },
+            {
+                "group_id": 204,
+                "primary_path": "http://111.229.33.190:8081/space/space",
+                "methods": {
+                    "GET": {
+                        "parameters": {
+                            "cguid": {
+                                "examples": [
+                                    "15aa9ed4-269c-4a63-ac65-a8aca9d2c55c",
+                                    "0566b5df-b6e0-4260-bfd0-f5eccc9a7e0c",
+                                    "1a14826b-23b7-4def-a7da-0cc5053a5ede"
+                                ],
+                                "frequency": 1.0,
+                                "confidence": 0.0006634934684630436,
+                                "required": true
+                            },
+                            "_pjax": {
+                                "examples": [
+                                    "#layout-content",
+                                    "#layout-content",
+                                    "#layout-content"
+                                ],
+                                "frequency": 0.5230202578268877,
+                                "confidence": 0.0006634934688918293,
+                                "required": false
+                            },
+                            "_": {
+                                "examples": [
+                                    "1737030120725",
+                                    "1737028990521",
+                                    "1744250817569"
+                                ],
+                                "frequency": 0.5156537753222836,
+                                "confidence": 0.0006634934688918293,
+                                "required": false
+                            }
+                        },
+                        "request_body": {
+                            "has_body": false
+                        },
+                        "examples": [
+                            {
+                                "index": 1,
+                                "path": "http://111.229.33.190:8081/space/space",
+                                "parameters": {
+                                    "tour": "1",
+                                    "cguid": "15aa9ed4-269c-4a63-ac65-a8aca9d2c55c"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.9968245029449463
+                            },
+                            {
+                                "index": 5,
+                                "path": "http://111.229.33.190:8081/space/space",
+                                "parameters": {
+                                    "cguid": "0566b5df-b6e0-4260-bfd0-f5eccc9a7e0c",
+                                    "_pjax": "#layout-content",
+                                    "_": "1737030120725"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.9968245029449463
+                            },
+                            {
+                                "index": 11,
+                                "path": "http://111.229.33.190:8081/space/space",
+                                "parameters": {
+                                    "tour": "1",
+                                    "cguid": "1a14826b-23b7-4def-a7da-0cc5053a5ede"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.9968245029449463
+                            }
+                        ]
+                    }
+                },
+                "similar_paths": [
+                    "http://111.229.33.190:8081/space/space"
+                ],
+                "example_count": 543,
+                "quality_metrics": {
+                    "size": 543,
+                    "similarity_score": 0.9968245029449463,
+                    "method_consistency": 1.0,
+                    "parameter_consistency": 0.401330376940133,
+                    "overall_quality": 0.7993849599616931
+                },
+                "cluster_type": "DAEGC"
+            },
+            {
+                "group_id": 300,
+                "primary_path": "http://111.229.33.190:8081/space/space/about",
+                "methods": {
+                    "GET": {
+                        "parameters": {
+                            "cguid": {
+                                "examples": [
+                                    "15aa9ed4-269c-4a63-ac65-a8aca9d2c55c",
+                                    "15aa9ed4-269c-4a63-ac65-a8aca9d2c55c",
+                                    "15aa9ed4-269c-4a63-ac65-a8aca9d2c55c"
+                                ],
+                                "frequency": 1.0,
+                                "confidence": 0.0008945097797550261,
+                                "required": true
+                            },
+                            "_pjax": {
+                                "examples": [
+                                    "#layout-content",
+                                    "#layout-content",
+                                    "#layout-content"
+                                ],
+                                "frequency": 0.8529411764705882,
+                                "confidence": 0.0008945097797550261,
+                                "required": true
+                            },
+                            "_": {
+                                "examples": [
+                                    "1744250817570",
+                                    "1744250185864",
+                                    "1744250275308"
+                                ],
+                                "frequency": 0.8529411764705882,
+                                "confidence": 0.0008945097797550261,
+                                "required": true
+                            }
+                        },
+                        "request_body": {
+                            "has_body": false
+                        },
+                        "examples": [
+                            {
+                                "index": 2,
+                                "path": "http://111.229.33.190:8081/space/space/about",
+                                "parameters": {
+                                    "cguid": "15aa9ed4-269c-4a63-ac65-a8aca9d2c55c"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.9918265342712402
+                            },
+                            {
+                                "index": 6,
+                                "path": "http://111.229.33.190:8081/space/space/about",
+                                "parameters": {
+                                    "cguid": "15aa9ed4-269c-4a63-ac65-a8aca9d2c55c"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.9918265342712402
+                            },
+                            {
+                                "index": 12,
+                                "path": "http://111.229.33.190:8081/space/space/about",
+                                "parameters": {
+                                    "cguid": "15aa9ed4-269c-4a63-ac65-a8aca9d2c55c"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.9918265342712402
+                            }
+                        ]
+                    }
+                },
+                "similar_paths": [
+                    "http://111.229.33.190:8081/space/space/about"
+                ],
+                "example_count": 68,
+                "quality_metrics": {
+                    "size": 68,
+                    "similarity_score": 0.9918265342712402,
+                    "method_consistency": 1.0,
+                    "parameter_consistency": 0.3695652173913043,
+                    "overall_quality": 0.7871305838875148
+                },
+                "cluster_type": "DAEGC"
+            },
+            {
+                "group_id": 400,
+                "primary_path": "http://111.229.33.190:8081/post/post/post",
+                "methods": {
+                    "POST": {
+                        "parameters": {
+                            "cguid": {
+                                "examples": [
+                                    "15aa9ed4-269c-4a63-ac65-a8aca9d2c55c",
+                                    "e782abba-254b-4d69-ae2c-6417c56768a3",
+                                    "45446c8f-2181-412f-ba18-20aa01e356fc"
+                                ],
+                                "frequency": 0.9875518672199171,
+                                "confidence": 4.734798039862653e-06,
+                                "required": true
+                            }
+                        },
+                        "request_body": {
+                            "has_body": false
+                        },
+                        "examples": [
+                            {
+                                "index": 3,
+                                "path": "http://111.229.33.190:8081/post/post/post",
+                                "parameters": {
+                                    "cguid": "15aa9ed4-269c-4a63-ac65-a8aca9d2c55c"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.9996508359909058
+                            },
+                            {
+                                "index": 7,
+                                "path": "http://111.229.33.190:8081/post/post/post",
+                                "parameters": {
+                                    "cguid": "e782abba-254b-4d69-ae2c-6417c56768a3"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.9996508359909058
+                            },
+                            {
+                                "index": 13,
+                                "path": "http://111.229.33.190:8081/post/post/post",
+                                "parameters": {
+                                    "cguid": "45446c8f-2181-412f-ba18-20aa01e356fc"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.9996508359909058
+                            }
+                        ]
+                    }
+                },
+                "similar_paths": [
+                    "http://111.229.33.190:8081/post/post/post"
+                ],
+                "example_count": 241,
+                "quality_metrics": {
+                    "size": 241,
+                    "similarity_score": 0.9996508359909058,
+                    "method_consistency": 1.0,
+                    "parameter_consistency": 0.0,
+                    "overall_quality": 0.6665502786636353
+                },
+                "cluster_type": "DAEGC"
+            },
+            {
+                "group_id": 500,
+                "primary_path": "http://111.229.33.190:8081/post/post/edit",
+                "methods": {
+                    "POST": {
+                        "parameters": {
+                            "id": {
+                                "examples": [
+                                    "24",
+                                    "24",
+                                    "24"
+                                ],
+                                "frequency": 1.0,
+                                "confidence": 1.2984990462427959e-05,
+                                "required": true
+                            },
+                            "cguid": {
+                                "examples": [
+                                    "15aa9ed4-269c-4a63-ac65-a8aca9d2c55c",
+                                    "e782abba-254b-4d69-ae2c-6417c56768a3",
+                                    "e782abba-254b-4d69-ae2c-6417c56768a3"
+                                ],
+                                "frequency": 0.8289473684210527,
+                                "confidence": 1.2984990462427959e-05,
+                                "required": true
+                            }
+                        },
+                        "request_body": {
+                            "has_body": false
+                        },
+                        "examples": [
+                            {
+                                "index": 8,
+                                "path": "http://111.229.33.190:8081/post/post/edit",
+                                "parameters": {
+                                    "id": "24"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.9974813461303711
+                            },
+                            {
+                                "index": 14,
+                                "path": "http://111.229.33.190:8081/post/post/edit",
+                                "parameters": {
+                                    "id": "24",
+                                    "cguid": "15aa9ed4-269c-4a63-ac65-a8aca9d2c55c"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.9974813461303711
+                            },
+                            {
+                                "index": 21,
+                                "path": "http://111.229.33.190:8081/post/post/edit",
+                                "parameters": {
+                                    "id": "24",
+                                    "cguid": "e782abba-254b-4d69-ae2c-6417c56768a3"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.9974813461303711
+                            }
+                        ]
+                    }
+                },
+                "similar_paths": [
+                    "http://111.229.33.190:8081/post/post/edit"
+                ],
+                "example_count": 76,
+                "quality_metrics": {
+                    "size": 76,
+                    "similarity_score": 0.9974813461303711,
+                    "method_consistency": 1.0,
+                    "parameter_consistency": 0.5467625899280576,
+                    "overall_quality": 0.8480813120194762
+                },
+                "cluster_type": "DAEGC"
+            },
+            {
+                "group_id": 603,
+                "primary_path": "http://111.229.33.190:8081/like/like/like",
+                "methods": {
+                    "POST": {
+                        "parameters": {
+                            "contentModel": {
+                                "examples": [
+                                    "humhub\\modules\\post\\models\\Post",
+                                    "humhub\\modules\\comment\\models\\Comment",
+                                    "humhub\\modules\\post\\models\\Post"
+                                ],
+                                "frequency": 1.0,
+                                "confidence": 0.0006891921511851251,
+                                "required": true
+                            },
+                            "contentId": {
+                                "examples": [
+                                    "27",
+                                    "42",
+                                    "23"
+                                ],
+                                "frequency": 0.9375,
+                                "confidence": 0.0006891921511851251,
+                                "required": true
+                            }
+                        },
+                        "request_body": {
+                            "has_body": false
+                        },
+                        "examples": [
+                            {
+                                "index": 9,
+                                "path": "http://111.229.33.190:8081/like/like/like",
+                                "parameters": {
+                                    "contentModel": "humhub\\modules\\post\\models\\Post",
+                                    "contentId": "27"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.9910615086555481
+                            },
+                            {
+                                "index": 22,
+                                "path": "http://111.229.33.190:8081/like/like/like",
+                                "parameters": {
+                                    "contentModel": "humhub\\modules\\comment\\models\\Comment",
+                                    "contentId": "42"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.9910615086555481
+                            },
+                            {
+                                "index": 27,
+                                "path": "http://111.229.33.190:8081/like/like/like",
+                                "parameters": {
+                                    "contentModel": "humhub\\modules\\post\\models\\Post",
+                                    "contentId": "23"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.9910615086555481
+                            }
+                        ]
+                    }
+                },
+                "similar_paths": [
+                    "http://111.229.33.190:8081/like/like/like"
+                ],
+                "example_count": 16,
+                "quality_metrics": {
+                    "size": 16,
+                    "similarity_score": 0.9910615086555481,
+                    "method_consistency": 1.0,
+                    "parameter_consistency": 0.5161290322580645,
+                    "overall_quality": 0.8357301803045375
+                },
+                "cluster_type": "DAEGC"
+            },
+            {
+                "group_id": 700,
+                "primary_path": "http://111.229.33.190:8081/like/like/unlike",
+                "methods": {
+                    "POST": {
+                        "parameters": {
+                            "contentModel": {
+                                "examples": [
+                                    "humhub\\modules\\post\\models\\Post",
+                                    "humhub\\modules\\post\\models\\Post",
+                                    "humhub\\modules\\post\\models\\Post"
+                                ],
+                                "frequency": 1.0,
+                                "confidence": 0.0012233108282089233,
+                                "required": true
+                            },
+                            "contentId": {
+                                "examples": [
+                                    "13",
+                                    "10",
+                                    "10"
+                                ],
+                                "frequency": 0.8888888888888888,
+                                "confidence": 0.0012233108282089233,
+                                "required": true
+                            }
+                        },
+                        "request_body": {
+                            "has_body": false
+                        },
+                        "examples": [
+                            {
+                                "index": 23,
+                                "path": "http://111.229.33.190:8081/like/like/unlike",
+                                "parameters": {
+                                    "contentModel": "humhub\\modules\\post\\models\\Post",
+                                    "contentId": "13"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.9895350933074951
+                            },
+                            {
+                                "index": 28,
+                                "path": "http://111.229.33.190:8081/like/like/unlike",
+                                "parameters": {
+                                    "contentModel": "humhub\\modules\\post\\models\\Post",
+                                    "contentId": "10"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.9895350933074951
+                            },
+                            {
+                                "index": 58,
+                                "path": "http://111.229.33.190:8081/like/like/unlike",
+                                "parameters": {
+                                    "contentModel": "humhub\\modules\\post\\models\\Post"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.9895350933074951
+                            }
+                        ]
+                    }
+                },
+                "similar_paths": [
+                    "http://111.229.33.190:8081/like/like/unlike"
+                ],
+                "example_count": 9,
+                "quality_metrics": {
+                    "size": 9,
+                    "similarity_score": 0.9895350933074951,
+                    "method_consistency": 1.0,
+                    "parameter_consistency": 0.5294117647058824,
+                    "overall_quality": 0.8396489526711258
+                },
+                "cluster_type": "DAEGC"
+            },
+            {
+                "group_id": 800,
+                "primary_path": "http://111.229.33.190:8081/space/manage",
+                "methods": {
+                    "GET": {
+                        "parameters": {
+                            "cguid": {
+                                "examples": [
+                                    "0e34a2b7-1495-4264-bb98-a502b40a9baa",
+                                    "21e1bb35-3277-4044-acf4-107f3c0b3b41",
+                                    "0ce7f0af-74e4-4890-9adf-fea87d42fea1"
+                                ],
+                                "frequency": 1.0,
+                                "confidence": 0.0008227509679272771,
+                                "required": true
+                            },
+                            "_pjax": {
+                                "examples": [
+                                    "#layout-content",
+                                    "#layout-content",
+                                    "#layout-content"
+                                ],
+                                "frequency": 1.0,
+                                "confidence": 0.0008227509679272771,
+                                "required": true
+                            },
+                            "_": {
+                                "examples": [
+                                    "1744778601345",
+                                    "1744778601440",
+                                    "1744778601472"
+                                ],
+                                "frequency": 1.0,
+                                "confidence": 0.0008227509679272771,
+                                "required": true
+                            }
+                        },
+                        "request_body": {
+                            "has_body": false
+                        },
+                        "examples": [
+                            {
+                                "index": 760,
+                                "path": "http://111.229.33.190:8081/space/manage",
+                                "parameters": {
+                                    "cguid": "0e34a2b7-1495-4264-bb98-a502b40a9baa",
+                                    "_pjax": "#layout-content",
+                                    "_": "1744778601345"
+                                },
+                                "confidence": "low",
+                                "similarity": 1.0000001192092896
+                            },
+                            {
+                                "index": 772,
+                                "path": "http://111.229.33.190:8081/space/manage",
+                                "parameters": {
+                                    "cguid": "21e1bb35-3277-4044-acf4-107f3c0b3b41",
+                                    "_pjax": "#layout-content",
+                                    "_": "1744778601440"
+                                },
+                                "confidence": "low",
+                                "similarity": 1.0000001192092896
+                            },
+                            {
+                                "index": 797,
+                                "path": "http://111.229.33.190:8081/space/manage",
+                                "parameters": {
+                                    "cguid": "0ce7f0af-74e4-4890-9adf-fea87d42fea1",
+                                    "_pjax": "#layout-content",
+                                    "_": "1744778601472"
+                                },
+                                "confidence": "low",
+                                "similarity": 1.0000001192092896
+                            }
+                        ]
+                    }
+                },
+                "similar_paths": [
+                    "http://111.229.33.190:8081/space/manage"
+                ],
+                "example_count": 42,
+                "quality_metrics": {
+                    "size": 42,
+                    "similarity_score": 1.0000001192092896,
+                    "method_consistency": 1.0,
+                    "parameter_consistency": 1.0,
+                    "overall_quality": 1.00000003973643
+                },
+                "cluster_type": "DAEGC"
+            },
+            {
+                "group_id": 900,
+                "primary_path": "http://111.229.33.190:8081/space/manage/security",
+                "methods": {
+                    "GET": {
+                        "parameters": {
+                            "cguid": {
+                                "examples": [
+                                    "0e34a2b7-1495-4264-bb98-a502b40a9baa",
+                                    "21e1bb35-3277-4044-acf4-107f3c0b3b41",
+                                    "78d3f2d5-4193-4c6a-ac11-72757437b1a3"
+                                ],
+                                "frequency": 1.0,
+                                "confidence": 0.0006045319023542106,
+                                "required": true
+                            },
+                            "_pjax": {
+                                "examples": [
+                                    "#layout-content",
+                                    "#layout-content",
+                                    "#layout-content"
+                                ],
+                                "frequency": 1.0,
+                                "confidence": 0.0006045319023542106,
+                                "required": true
+                            },
+                            "_": {
+                                "examples": [
+                                    "1744778601346",
+                                    "1744778601441",
+                                    "1744778601476"
+                                ],
+                                "frequency": 0.9333333333333333,
+                                "confidence": 0.0006045319023542106,
+                                "required": true
+                            }
+                        },
+                        "request_body": {
+                            "has_body": false
+                        },
+                        "examples": [
+                            {
+                                "index": 761,
+                                "path": "http://111.229.33.190:8081/space/manage/security",
+                                "parameters": {
+                                    "cguid": "0e34a2b7-1495-4264-bb98-a502b40a9baa",
+                                    "_pjax": "#layout-content",
+                                    "_": "1744778601346"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.9994096159934998
+                            },
+                            {
+                                "index": 773,
+                                "path": "http://111.229.33.190:8081/space/manage/security",
+                                "parameters": {
+                                    "cguid": "21e1bb35-3277-4044-acf4-107f3c0b3b41",
+                                    "_pjax": "#layout-content",
+                                    "_": "1744778601441"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.9994096159934998
+                            },
+                            {
+                                "index": 801,
+                                "path": "http://111.229.33.190:8081/space/manage/security",
+                                "parameters": {
+                                    "cguid": "78d3f2d5-4193-4c6a-ac11-72757437b1a3",
+                                    "_pjax": "#layout-content",
+                                    "_": "1744778601476"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.9994096159934998
+                            }
+                        ]
+                    }
+                },
+                "similar_paths": [
+                    "http://111.229.33.190:8081/space/manage/security"
+                ],
+                "example_count": 45,
+                "quality_metrics": {
+                    "size": 45,
+                    "similarity_score": 0.9994096159934998,
+                    "method_consistency": 1.0,
+                    "parameter_consistency": 0.6818181818181819,
+                    "overall_quality": 0.8937425992705604
+                },
+                "cluster_type": "DAEGC"
+            },
+            {
+                "group_id": 1000,
+                "primary_path": "http://111.229.33.190:8081/user/people",
+                "methods": {
+                    "GET": {
+                        "parameters": {
+                            "_pjax": {
+                                "examples": [
+                                    "#layout-content",
+                                    "#layout-content",
+                                    "#layout-content"
+                                ],
+                                "frequency": 1.0,
+                                "confidence": 0.001507324050180614,
+                                "required": true
+                            },
+                            "_": {
+                                "examples": [
+                                    "1744778601347",
+                                    "1744778601435",
+                                    "1744778601454"
+                                ],
+                                "frequency": 1.0,
+                                "confidence": 0.001507324050180614,
+                                "required": true
+                            }
+                        },
+                        "request_body": {
+                            "has_body": false
+                        },
+                        "examples": [
+                            {
+                                "index": 762,
+                                "path": "http://111.229.33.190:8081/user/people",
+                                "parameters": {
+                                    "_pjax": "#layout-content",
+                                    "_": "1744778601347"
+                                },
+                                "confidence": "low",
+                                "similarity": 1.0
+                            },
+                            {
+                                "index": 767,
+                                "path": "http://111.229.33.190:8081/user/people",
+                                "parameters": {
+                                    "_pjax": "#layout-content",
+                                    "_": "1744778601435"
+                                },
+                                "confidence": "low",
+                                "similarity": 1.0
+                            },
+                            {
+                                "index": 782,
+                                "path": "http://111.229.33.190:8081/user/people",
+                                "parameters": {
+                                    "_pjax": "#layout-content",
+                                    "_": "1744778601454"
+                                },
+                                "confidence": "low",
+                                "similarity": 1.0
+                            }
+                        ]
+                    }
+                },
+                "similar_paths": [
+                    "http://111.229.33.190:8081/user/people"
+                ],
+                "example_count": 121,
+                "quality_metrics": {
+                    "size": 121,
+                    "similarity_score": 1.0,
+                    "method_consistency": 1.0,
+                    "parameter_consistency": 1.0,
+                    "overall_quality": 1.0
+                },
+                "cluster_type": "DAEGC"
+            },
+            {
+                "group_id": 1100,
+                "primary_path": "http://111.229.33.190:8081/user/account/edit",
+                "methods": {
+                    "GET": {
+                        "parameters": {
+                            "_pjax": {
+                                "examples": [
+                                    "#layout-content",
+                                    "#layout-content",
+                                    "#layout-content"
+                                ],
+                                "frequency": 1.0,
+                                "confidence": 0.0009800418047234416,
+                                "required": true
+                            },
+                            "_": {
+                                "examples": [
+                                    "1744778601350",
+                                    "1744778601442",
+                                    "1744778601455"
+                                ],
+                                "frequency": 1.0,
+                                "confidence": 0.0009800418047234416,
+                                "required": true
+                            }
+                        },
+                        "request_body": {
+                            "has_body": false
+                        },
+                        "examples": [
+                            {
+                                "index": 765,
+                                "path": "http://111.229.33.190:8081/user/account/edit",
+                                "parameters": {
+                                    "_pjax": "#layout-content",
+                                    "_": "1744778601350"
+                                },
+                                "confidence": "low",
+                                "similarity": 1.0
+                            },
+                            {
+                                "index": 774,
+                                "path": "http://111.229.33.190:8081/user/account/edit",
+                                "parameters": {
+                                    "_pjax": "#layout-content",
+                                    "_": "1744778601442"
+                                },
+                                "confidence": "low",
+                                "similarity": 1.0
+                            },
+                            {
+                                "index": 783,
+                                "path": "http://111.229.33.190:8081/user/account/edit",
+                                "parameters": {
+                                    "_pjax": "#layout-content",
+                                    "_": "1744778601455"
+                                },
+                                "confidence": "low",
+                                "similarity": 1.0
+                            }
+                        ]
+                    }
+                },
+                "similar_paths": [
+                    "http://111.229.33.190:8081/user/account/edit"
+                ],
+                "example_count": 74,
+                "quality_metrics": {
+                    "size": 74,
+                    "similarity_score": 1.0,
+                    "method_consistency": 1.0,
+                    "parameter_consistency": 1.0,
+                    "overall_quality": 1.0
+                },
+                "cluster_type": "DAEGC"
+            },
+            {
+                "group_id": 1200,
+                "primary_path": "http://111.229.33.190:8081/user/account/change-username",
+                "methods": {
+                    "GET": {
+                        "parameters": {
+                            "_pjax": {
+                                "examples": [
+                                    "#layout-content",
+                                    "#layout-content",
+                                    "#layout-content"
+                                ],
+                                "frequency": 1.0,
+                                "confidence": 0.0005004566046409309,
+                                "required": true
+                            },
+                            "_": {
+                                "examples": [
+                                    "1744778601351",
+                                    "1744778601443",
+                                    "1744778601458"
+                                ],
+                                "frequency": 1.0,
+                                "confidence": 0.0005004566046409309,
+                                "required": true
+                            }
+                        },
+                        "request_body": {
+                            "has_body": false
+                        },
+                        "examples": [
+                            {
+                                "index": 766,
+                                "path": "http://111.229.33.190:8081/user/account/change-username",
+                                "parameters": {
+                                    "_pjax": "#layout-content",
+                                    "_": "1744778601351"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.9999998807907104
+                            },
+                            {
+                                "index": 775,
+                                "path": "http://111.229.33.190:8081/user/account/change-username",
+                                "parameters": {
+                                    "_pjax": "#layout-content",
+                                    "_": "1744778601443"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.9999998807907104
+                            },
+                            {
+                                "index": 785,
+                                "path": "http://111.229.33.190:8081/user/account/change-username",
+                                "parameters": {
+                                    "_pjax": "#layout-content",
+                                    "_": "1744778601458"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.9999998807907104
+                            }
+                        ]
+                    }
+                },
+                "similar_paths": [
+                    "http://111.229.33.190:8081/user/account/change-username"
+                ],
+                "example_count": 65,
+                "quality_metrics": {
+                    "size": 65,
+                    "similarity_score": 0.9999998807907104,
+                    "method_consistency": 1.0,
+                    "parameter_consistency": 1.0,
+                    "overall_quality": 0.9999999602635702
+                },
+                "cluster_type": "DAEGC"
+            },
+            {
+                "group_id": 1300,
+                "primary_path": "http://111.229.33.190:8081/admin/module/list",
+                "methods": {
+                    "GET": {
+                        "parameters": {},
+                        "request_body": {
+                            "has_body": false
+                        },
+                        "examples": [
+                            {
+                                "index": 1128,
+                                "path": "http://111.229.33.190:8081/admin/module/list",
+                                "parameters": {
+                                    "_pjax": "#layout-content",
+                                    "_": "1744780859408"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.9758099317550659
+                            },
+                            {
+                                "index": 1134,
+                                "path": "http://111.229.33.190:8081/admin/module/list",
+                                "parameters": {
+                                    "_pjax": "#layout-content",
+                                    "_": "1744780859418"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.9758099317550659
+                            },
+                            {
+                                "index": 1136,
+                                "path": "http://111.229.33.190:8081/admin/module/list",
+                                "parameters": {
+                                    "_pjax": "#layout-content",
+                                    "_": "1744780859425"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.9758099317550659
+                            }
+                        ]
+                    }
+                },
+                "similar_paths": [
+                    "http://111.229.33.190:8081/admin/module/list"
+                ],
+                "example_count": 278,
+                "quality_metrics": {
+                    "size": 278,
+                    "similarity_score": 0.9758099317550659,
+                    "method_consistency": 1.0,
+                    "parameter_consistency": 0.0,
+                    "overall_quality": 0.658603310585022
+                },
+                "cluster_type": "DAEGC"
+            },
+            {
+                "group_id": 1400,
+                "primary_path": "http://111.229.33.190:8081/marketplace/purchase",
+                "methods": {
+                    "GET": {
+                        "parameters": {
+                            "_pjax": {
+                                "examples": [
+                                    "#layout-content",
+                                    "#layout-content",
+                                    "#layout-content"
+                                ],
+                                "frequency": 1.0,
+                                "confidence": 0.0008131481590680778,
+                                "required": true
+                            },
+                            "_": {
+                                "examples": [
+                                    "1744780859419",
+                                    "1744780859426",
+                                    "1744780859442"
+                                ],
+                                "frequency": 1.0,
+                                "confidence": 0.0008131481590680778,
+                                "required": true
+                            }
+                        },
+                        "request_body": {
+                            "has_body": false
+                        },
+                        "examples": [
+                            {
+                                "index": 1135,
+                                "path": "http://111.229.33.190:8081/marketplace/purchase",
+                                "parameters": {
+                                    "_pjax": "#layout-content",
+                                    "_": "1744780859419"
+                                },
+                                "confidence": "low",
+                                "similarity": 1.0
+                            },
+                            {
+                                "index": 1137,
+                                "path": "http://111.229.33.190:8081/marketplace/purchase",
+                                "parameters": {
+                                    "_pjax": "#layout-content",
+                                    "_": "1744780859426"
+                                },
+                                "confidence": "low",
+                                "similarity": 1.0
+                            },
+                            {
+                                "index": 1146,
+                                "path": "http://111.229.33.190:8081/marketplace/purchase",
+                                "parameters": {
+                                    "_pjax": "#layout-content",
+                                    "_": "1744780859442"
+                                },
+                                "confidence": "low",
+                                "similarity": 1.0
+                            }
+                        ]
+                    }
+                },
+                "similar_paths": [
+                    "http://111.229.33.190:8081/marketplace/purchase"
+                ],
+                "example_count": 11,
+                "quality_metrics": {
+                    "size": 11,
+                    "similarity_score": 1.0,
+                    "method_consistency": 1.0,
+                    "parameter_consistency": 1.0,
+                    "overall_quality": 1.0
+                },
+                "cluster_type": "DAEGC"
+            },
+            {
+                "group_id": 1500,
+                "primary_path": "http://111.229.33.190:8081/notification/list",
+                "methods": {
+                    "GET": {
+                        "parameters": {
+                            "from": {
+                                "examples": [
+                                    "0",
+                                    "0",
+                                    "0"
+                                ],
+                                "frequency": 1.0,
+                                "confidence": 0.001599614624865353,
+                                "required": true
+                            }
+                        },
+                        "request_body": {
+                            "has_body": false
+                        },
+                        "examples": [
+                            {
+                                "index": 1413,
+                                "path": "http://111.229.33.190:8081/notification/list",
+                                "parameters": {
+                                    "from": "0"
+                                },
+                                "confidence": "low",
+                                "similarity": 1.0
+                            },
+                            {
+                                "index": 1418,
+                                "path": "http://111.229.33.190:8081/notification/list",
+                                "parameters": {
+                                    "from": "0"
+                                },
+                                "confidence": "low",
+                                "similarity": 1.0
+                            },
+                            {
+                                "index": 1457,
+                                "path": "http://111.229.33.190:8081/notification/list",
+                                "parameters": {
+                                    "from": "0"
+                                },
+                                "confidence": "low",
+                                "similarity": 1.0
+                            }
+                        ]
+                    }
+                },
+                "similar_paths": [
+                    "http://111.229.33.190:8081/notification/list"
+                ],
+                "example_count": 218,
+                "quality_metrics": {
+                    "size": 218,
+                    "similarity_score": 1.0,
+                    "method_consistency": 1.0,
+                    "parameter_consistency": 1.0,
+                    "overall_quality": 1.0
+                },
+                "cluster_type": "DAEGC"
+            },
+            {
+                "group_id": 1600,
+                "primary_path": "http://111.229.33.190:8081/space/membership/invite",
+                "methods": {
+                    "GET": {
+                        "parameters": {
+                            "cguid": {
+                                "examples": [
+                                    "0566b5df-b6e0-4260-bfd0-f5eccc9a7e0c",
+                                    "0566b5df-b6e0-4260-bfd0-f5eccc9a7e0c",
+                                    "2a61088c-1182-463d-90cb-2cdea7b7385c"
+                                ],
+                                "frequency": 1.0,
+                                "confidence": 0.0004925844259560108,
+                                "required": true
+                            }
+                        },
+                        "request_body": {
+                            "has_body": false
+                        },
+                        "examples": [
+                            {
+                                "index": 1414,
+                                "path": "http://111.229.33.190:8081/space/membership/invite",
+                                "parameters": {
+                                    "cguid": "0566b5df-b6e0-4260-bfd0-f5eccc9a7e0c"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.7177088260650635
+                            },
+                            {
+                                "index": 1509,
+                                "path": "http://111.229.33.190:8081/space/membership/invite",
+                                "parameters": {
+                                    "cguid": "0566b5df-b6e0-4260-bfd0-f5eccc9a7e0c"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.7177088260650635
+                            },
+                            {
+                                "index": 1534,
+                                "path": "http://111.229.33.190:8081/space/membership/invite",
+                                "parameters": {
+                                    "cguid": "2a61088c-1182-463d-90cb-2cdea7b7385c"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.7177088260650635
+                            }
+                        ]
+                    },
+                    "POST": {
+                        "parameters": {
+                            "cguid": {
+                                "examples": [
+                                    "0566b5df-b6e0-4260-bfd0-f5eccc9a7e0c",
+                                    "0566b5df-b6e0-4260-bfd0-f5eccc9a7e0c",
+                                    "0566b5df-b6e0-4260-bfd0-f5eccc9a7e0c"
+                                ],
+                                "frequency": 1.0,
+                                "confidence": 0.000492434948682785,
+                                "required": true
+                            }
+                        },
+                        "request_body": {
+                            "has_body": false
+                        },
+                        "examples": [
+                            {
+                                "index": 1415,
+                                "path": "http://111.229.33.190:8081/space/membership/invite",
+                                "parameters": {
+                                    "cguid": "0566b5df-b6e0-4260-bfd0-f5eccc9a7e0c"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.7177088260650635
+                            },
+                            {
+                                "index": 1488,
+                                "path": "http://111.229.33.190:8081/space/membership/invite",
+                                "parameters": {
+                                    "cguid": "0566b5df-b6e0-4260-bfd0-f5eccc9a7e0c"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.7177088260650635
+                            },
+                            {
+                                "index": 1510,
+                                "path": "http://111.229.33.190:8081/space/membership/invite",
+                                "parameters": {
+                                    "cguid": "0566b5df-b6e0-4260-bfd0-f5eccc9a7e0c"
+                                },
+                                "confidence": "low",
+                                "similarity": 0.7177088260650635
+                            }
+                        ]
+                    }
+                },
+                "similar_paths": [
+                    "http://111.229.33.190:8081/space/membership/invite"
+                ],
+                "example_count": 235,
+                "quality_metrics": {
+                    "size": 235,
+                    "similarity_score": 0.7177088260650635,
+                    "method_consistency": 0.7106382978723405,
+                    "parameter_consistency": 1.0,
+                    "overall_quality": 0.809449041312468
+                },
+                "cluster_type": "DAEGC"
+            },
+            {
+                "group_id": 1700,
+                "primary_path": "http://111.229.33.190:8081/marketplace/update",
+                "methods": {
+                    "GET": {
+                        "parameters": {},
+                        "request_body": {
+                            "has_body": false
+                        },
+                        "examples": [
+                            {
+                                "index": 1420,
+                                "path": "http://111.229.33.190:8081/marketplace/update",
+                                "parameters": {},
+                                "confidence": "low",
+                                "similarity": 0.9964218139648438
+                            },
+                            {
+                                "index": 1421,
+                                "path": "http://111.229.33.190:8081/marketplace/update",
+                                "parameters": {},
+                                "confidence": "low",
+                                "similarity": 0.9964218139648438
+                            },
+                            {
+                                "index": 1422,
+                                "path": "http://111.229.33.190:8081/marketplace/update",
+                                "parameters": {},
+                                "confidence": "low",
+                                "similarity": 0.9964218139648438
+                            }
+                        ]
+                    }
+                },
+                "similar_paths": [
+                    "http://111.229.33.190:8081/marketplace/update"
+                ],
+                "example_count": 208,
+                "quality_metrics": {
+                    "size": 208,
+                    "similarity_score": 0.9964218139648438,
+                    "method_consistency": 1.0,
+                    "parameter_consistency": 0.0,
+                    "overall_quality": 0.6654739379882812
+                },
+                "cluster_type": "DAEGC"
+            }
+        ]
+    }
+]

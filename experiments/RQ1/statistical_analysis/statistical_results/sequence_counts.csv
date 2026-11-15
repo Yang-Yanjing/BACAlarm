@@ -1,0 +1,9 @@
+api_set,violation_n,violation_negative,violation_positive,exploit_n,exploit_negative,exploit_positive
+1,500,450,50,70,50,20
+2,500,450,50,70,50,20
+3,500,450,50,70,50,20
+4,500,450,50,70,50,20
+5,500,450,50,70,50,20
+6,500,450,50,70,50,20
+7,210,150,60,70,50,20
+8,500,450,50,70,50,20

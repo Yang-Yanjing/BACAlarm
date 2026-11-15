@@ -1,0 +1,2072 @@
+{
+    "API_2": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/user/account/edit",
+        "method": "Get",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [],
+        "sample_body": {},
+        "sample_headers": {
+            "User-Agent": "python-requests/2.32.3",
+            "Accept-Encoding": "gzip, deflate, br, zstd",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
+            "Cookie": "_csrf=1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDS; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V; PHPSESSID=yoQIbFZ1VQMnalwRsXSLXfa9-V"
+        }
+    },
+    "API_5": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/space/spaces",
+        "method": "Get",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [],
+        "sample_body": {},
+        "sample_headers": {
+            "User-Agent": "python-requests/2.32.3",
+            "Accept-Encoding": "gzip, deflate, br, zstd",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
+            "Cookie": "_csrf=1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDS; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V; PHPSESSID=yoQIbFZ1VQMnalwRsXSLXfa9-V"
+        }
+    },
+    "API_6": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/user/people",
+        "method": "Get",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [],
+        "sample_body": {},
+        "sample_headers": {
+            "User-Agent": "python-requests/2.32.3",
+            "Accept-Encoding": "gzip, deflate, br, zstd",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
+            "Cookie": "_csrf=1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDS; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V; PHPSESSID=yoQIbFZ1VQMnalwRsXSLXfa9-V"
+        }
+    },
+    "API_8": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/space/space",
+        "method": "Get",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [
+            "tour",
+            "cguid"
+        ],
+        "sample_body": {},
+        "sample_headers": {
+            "User-Agent": "python-requests/2.32.3",
+            "Accept-Encoding": "gzip, deflate, br, zstd",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
+            "Cookie": "_csrf=1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDS; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V; PHPSESSID=yoQIbFZ1VQMnalwRsXSLXfa9-V; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V"
+        }
+    },
+    "API_10": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/user/profile/about",
+        "method": "Get",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [
+            "cguid"
+        ],
+        "sample_body": {},
+        "sample_headers": {
+            "User-Agent": "python-requests/2.32.3",
+            "Accept-Encoding": "gzip, deflate, br, zstd",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
+            "Cookie": "_csrf=1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDS; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V; PHPSESSID=yoQIbFZ1VQMnalwRsXSLXfa9-V"
+        }
+    },
+    "API_13": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/user/account/edit-settings",
+        "method": "Get",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [],
+        "sample_body": {},
+        "sample_headers": {
+            "User-Agent": "python-requests/2.32.3",
+            "Accept-Encoding": "gzip, deflate, br, zstd",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
+            "Cookie": "_csrf=1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDS; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V; PHPSESSID=yoQIbFZ1VQMnalwRsXSLXfa9-V"
+        }
+    },
+    "API_14": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/user/account/change-username",
+        "method": "Get",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [],
+        "sample_body": {},
+        "sample_headers": {
+            "User-Agent": "python-requests/2.32.3",
+            "Accept-Encoding": "gzip, deflate, br, zstd",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
+            "Cookie": "_csrf=1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDS; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V; PHPSESSID=yoQIbFZ1VQMnalwRsXSLXfa9-V"
+        }
+    },
+    "API_15": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/user/account/change-email",
+        "method": "Get",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [],
+        "sample_body": {},
+        "sample_headers": {
+            "User-Agent": "python-requests/2.32.3",
+            "Accept-Encoding": "gzip, deflate, br, zstd",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
+            "Cookie": "_csrf=1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDS; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V; PHPSESSID=yoQIbFZ1VQMnalwRsXSLXfa9-V"
+        }
+    },
+    "API_18": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/admin/space",
+        "method": "Get",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [
+            0
+        ],
+        "identified_request_params": [],
+        "sample_body": {},
+        "sample_headers": {
+            "User-Agent": "python-requests/2.32.3",
+            "Accept-Encoding": "gzip, deflate, br, zstd",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
+            "Cookie": "_csrf=1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDS; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V; PHPSESSID=yoQIbFZ1VQMnalwRsXSLXfa9-V"
+        }
+    },
+    "API_19": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/admin/module/list",
+        "method": "Get",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [
+            0
+        ],
+        "identified_request_params": [],
+        "sample_body": {},
+        "sample_headers": {
+            "User-Agent": "python-requests/2.32.3",
+            "Accept-Encoding": "gzip, deflate, br, zstd",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
+            "Cookie": "_csrf=1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDS; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V; PHPSESSID=yoQIbFZ1VQMnalwRsXSLXfa9-V; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V"
+        }
+    },
+    "API_23": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/admin/user-profile",
+        "method": "Get",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [
+            0
+        ],
+        "identified_request_params": [],
+        "sample_body": {},
+        "sample_headers": {
+            "User-Agent": "python-requests/2.32.3",
+            "Accept-Encoding": "gzip, deflate, br, zstd",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
+            "Cookie": "_csrf=1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDS; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V; PHPSESSID=yoQIbFZ1VQMnalwRsXSLXfa9-V"
+        }
+    },
+    "API_28": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/user/profile",
+        "method": "Get",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [
+            "cguid"
+        ],
+        "sample_body": {},
+        "sample_headers": {
+            "User-Agent": "python-requests/2.32.3",
+            "Accept-Encoding": "gzip, deflate, br, zstd",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
+            "Cookie": "_csrf=1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDS; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V; PHPSESSID=yoQIbFZ1VQMnalwRsXSLXfa9-V"
+        }
+    },
+    "API_34": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/space/manage",
+        "method": "Get",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [
+            "cguid"
+        ],
+        "sample_body": {},
+        "sample_headers": {
+            "User-Agent": "python-requests/2.32.3",
+            "Accept-Encoding": "gzip, deflate, br, zstd",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
+            "Cookie": "_csrf=1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDS; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V; PHPSESSID=yoQIbFZ1VQMnalwRsXSLXfa9-V"
+        }
+    },
+    "API_35": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/space/manage/security",
+        "method": "Get",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [
+            "cguid"
+        ],
+        "sample_body": {},
+        "sample_headers": {
+            "User-Agent": "python-requests/2.32.3",
+            "Accept-Encoding": "gzip, deflate, br, zstd",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
+            "Cookie": "_csrf=1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDS; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V; PHPSESSID=yoQIbFZ1VQMnalwRsXSLXfa9-V"
+        }
+    },
+    "API_36": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/space/manage/member",
+        "method": "Get",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [
+            "cguid"
+        ],
+        "sample_body": {},
+        "sample_headers": {
+            "User-Agent": "python-requests/2.32.3",
+            "Accept-Encoding": "gzip, deflate, br, zstd",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
+            "Cookie": "_csrf=1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDS; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V; PHPSESSID=yoQIbFZ1VQMnalwRsXSLXfa9-V"
+        }
+    },
+    "API_37": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/space/manage/module",
+        "method": "Get",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [
+            "cguid"
+        ],
+        "sample_body": {},
+        "sample_headers": {
+            "User-Agent": "python-requests/2.32.3",
+            "Accept-Encoding": "gzip, deflate, br, zstd",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
+            "Cookie": "_csrf=1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDS; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V; PHPSESSID=yoQIbFZ1VQMnalwRsXSLXfa9-V"
+        }
+    },
+    "API_39": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/space/space/about",
+        "method": "Get",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [
+            "cguid"
+        ],
+        "sample_body": {},
+        "sample_headers": {
+            "User-Agent": "python-requests/2.32.3",
+            "Accept-Encoding": "gzip, deflate, br, zstd",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
+            "Cookie": "_csrf=1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDS; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V; PHPSESSID=yoQIbFZ1VQMnalwRsXSLXfa9-V"
+        }
+    },
+    "API_40": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/marketplace/purchase",
+        "method": "Get",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [],
+        "sample_body": {},
+        "sample_headers": {
+            "User-Agent": "python-requests/2.32.3",
+            "Accept-Encoding": "gzip, deflate, br, zstd",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
+            "Cookie": "_csrf=1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDS; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V; PHPSESSID=yoQIbFZ1VQMnalwRsXSLXfa9-V"
+        }
+    },
+    "API_41": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/marketplace/update",
+        "method": "Get",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [],
+        "sample_body": {},
+        "sample_headers": {
+            "User-Agent": "python-requests/2.32.3",
+            "Accept-Encoding": "gzip, deflate, br, zstd",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
+            "Cookie": "_csrf=1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDS; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V; PHPSESSID=yoQIbFZ1VQMnalwRsXSLXfa9-V"
+        }
+    },
+    "API_42": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/marketplace/browse/thirdparty-disclaimer",
+        "method": "Get",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [],
+        "sample_body": {},
+        "sample_headers": {
+            "User-Agent": "python-requests/2.32.3",
+            "Accept-Encoding": "gzip, deflate, br, zstd",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
+            "Cookie": "_csrf=1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDS; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V; PHPSESSID=yoQIbFZ1VQMnalwRsXSLXfa9-V"
+        }
+    },
+    "API_43": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/topic/manage",
+        "method": "Get",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [
+            "cguid"
+        ],
+        "sample_body": {},
+        "sample_headers": {
+            "User-Agent": "python-requests/2.32.3",
+            "Accept-Encoding": "gzip, deflate, br, zstd",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
+            "Cookie": "_csrf=1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDS; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V; PHPSESSID=yoQIbFZ1VQMnalwRsXSLXfa9-V"
+        }
+    },
+    "API_47": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/space/manage/member/change-owner",
+        "method": "Get",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [
+            "cguid"
+        ],
+        "sample_body": {},
+        "sample_headers": {
+            "User-Agent": "python-requests/2.32.3",
+            "Accept-Encoding": "gzip, deflate, br, zstd",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
+            "Cookie": "_csrf=1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDS; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V; PHPSESSID=yoQIbFZ1VQMnalwRsXSLXfa9-V; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V"
+        }
+    },
+    "API_50": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/activity/admin/defaults",
+        "method": "Get",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [
+            1
+        ],
+        "identified_request_params": [],
+        "sample_body": {},
+        "sample_headers": {
+            "User-Agent": "python-requests/2.32.3",
+            "Accept-Encoding": "gzip, deflate, br, zstd",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
+            "Cookie": "_csrf=1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDS; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V; PHPSESSID=yoQIbFZ1VQMnalwRsXSLXfa9-V"
+        }
+    },
+    "API_55": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/admin/information/database",
+        "method": "Get",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [
+            0
+        ],
+        "identified_request_params": [],
+        "sample_body": {},
+        "sample_headers": {
+            "User-Agent": "python-requests/2.32.3",
+            "Accept-Encoding": "gzip, deflate, br, zstd",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
+            "Cookie": "_csrf=1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDS; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V; PHPSESSID=yoQIbFZ1VQMnalwRsXSLXfa9-V"
+        }
+    },
+    "API_56": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/admin/information/background-jobs",
+        "method": "Get",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [
+            0
+        ],
+        "identified_request_params": [],
+        "sample_body": {},
+        "sample_headers": {
+            "User-Agent": "python-requests/2.32.3",
+            "Accept-Encoding": "gzip, deflate, br, zstd",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
+            "Cookie": "_csrf=1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDS; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V; PHPSESSID=yoQIbFZ1VQMnalwRsXSLXfa9-V"
+        }
+    },
+    "API_63": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/space/manage/default/advanced",
+        "method": "Get",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [
+            "cguid"
+        ],
+        "sample_body": {},
+        "sample_headers": {
+            "User-Agent": "python-requests/2.32.3",
+            "Accept-Encoding": "gzip, deflate, br, zstd",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
+            "Cookie": "_csrf=vvLbfdIyKnHKvmryDh0t67CmyyJWZcB4nODH6150dEwvvLbfdIyKnHKvmryDh0t67CmyyJWZcB4nODH6150dEwvvLbfdIyKnHKvmryDh0t67CmyyJWZcB4nODH6150dEwvvLbfdIyKnHKvmryDh0t67CmyyJWZcB4nODH6; _identity=eEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPaj; PHPSESSID=tGP2Nh33xXr0I4ohTfsy1vicjG"
+        }
+    },
+    "API_64": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/space/manage/security/permissions",
+        "method": "Get",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [
+            "cguid"
+        ],
+        "sample_body": {},
+        "sample_headers": {
+            "User-Agent": "python-requests/2.32.3",
+            "Accept-Encoding": "gzip, deflate, br, zstd",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
+            "Cookie": "_csrf=vvLbfdIyKnHKvmryDh0t67CmyyJWZcB4nODH6150dEwvvLbfdIyKnHKvmryDh0t67CmyyJWZcB4nODH6150dEwvvLbfdIyKnHKvmryDh0t67CmyyJWZcB4nODH6150dEwvvLbfdIyKnHKvmryDh0t67CmyyJWZcB4nODH6; _identity=eEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPaj; PHPSESSID=tGP2Nh33xXr0I4ohTfsy1vicjG"
+        }
+    },
+    "API_65": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/space/manage/member/index",
+        "method": "Get",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [
+            "cguid"
+        ],
+        "sample_body": {},
+        "sample_headers": {
+            "User-Agent": "python-requests/2.32.3",
+            "Accept-Encoding": "gzip, deflate, br, zstd",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
+            "Cookie": "_csrf=vvLbfdIyKnHKvmryDh0t67CmyyJWZcB4nODH6150dEwvvLbfdIyKnHKvmryDh0t67CmyyJWZcB4nODH6150dEwvvLbfdIyKnHKvmryDh0t67CmyyJWZcB4nODH6150dEwvvLbfdIyKnHKvmryDh0t67CmyyJWZcB4nODH6; _identity=eEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPaj; PHPSESSID=tGP2Nh33xXr0I4ohTfsy1vicjG"
+        }
+    },
+    "API_84": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/notification/list",
+        "method": "Get",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [
+            "from"
+        ],
+        "sample_body": {},
+        "sample_headers": {
+            "Host": "111.229.33.190:8081",
+            "Proxy-Connection": "keep-alive",
+            "X-CSRF-Token": "9i4eVNf9ChLAh9tqFgk8NMOKTkfzdnr6ULrpiff6lTu0RCsXnMR8XqzAkghYW0Z67twHKapOSK4f7IjNhY7Qbw==",
+            "X-Requested-With": "XMLHttpRequest",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/131.0.0.0 Safari/537.36 Edg/131.0.0.0",
+            "Accept": "*/*",
+            "Referer": "http://111.229.33.190:8081/index.php?r=user%2Faccount%2Fedit",
+            "Accept-Encoding": "gzip, deflate",
+            "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6",
+            "Cookie": "_csrf=Cqan7DFmgy5ICfp24WzJfs10XMcGmv5XGCdFprJmYrMCqan7DFmgy5ICfp24WzJfs10XMcGmv5XGCdFprJmYrMCqan7DFmgy5ICfp24WzJfs10XMcGmv5XGCdFprJmYrMCqan7DFmgy5ICfp24WzJfs10XMcGmv5XGCdFp; _identity=HIW8Bgp6_LWgQr-5VxJ39ZfnrNQiq_VRhQqU6D_j9WMHIW8Bgp6_LWgQr-5VxJ39ZfnrNQiq_VRhQqU6D_j9WMHIW8Bgp6_LWgQr-5VxJ39ZfnrNQiq_VRhQqU6D_j9WMHIW8Bgp6_LWgQr-5VxJ39ZfnrNQiq_VRhQqU6D_j9WMHIW8Bgp6_LWgQr-5VxJ39ZfnrNQiq; PHPSESSID=BaUjpdBAa8ROj1yMHS-KDM3mKE"
+        }
+    },
+    "API_100": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/space/browse/search-json",
+        "method": "Get",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [
+            "keyword"
+        ],
+        "sample_body": {},
+        "sample_headers": {
+            "Host": "111.229.33.190:8081",
+            "Accept": "application/json, text/javascript, */*; q=0.01",
+            "X-CSRF-Token": "mfMr3ePtWD2hM9rg2xBtf0llhMS-ixXHCi5KpMBy7Huhm2e3kpo5cc98kpi_XRg-ehzriP3TW5M4Fj_NpDuuNw==",
+            "X-Requested-With": "XMLHttpRequest",
+            "Accept-Language": "zh-CN",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.6533.100 Safari/537.36",
+            "Referer": "http://111.229.33.190:8081/index.php?r=admin%2Fgroup%2Fedit",
+            "Accept-Encoding": "gzip, deflate, br",
+            "Cookie": "PHPSESSID=Ejog8O41YD4tFS1jaypAvTLp5c; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V; _csrf=LU3bFjVkLrtGzoEorLQrtDoEOFLclVleaLRrzcUr6Y4LU3bFjVkLrtGzoEorLQrtDoEOFLclVleaLRrzcUr6Y4LU3bFjVkLrtGzoEorLQrtDoEOFLclVleaLRrzcUr6Y4LU3bFjVkLrtGzoEorLQrtDoEOFLclVleaLRrz; RichTextEditor.backup=%7B%22undefined%22%3A%22sdbfxcavsdxbh%22%2C%22post_input_24_input%22%3A%22sdbfxcavsdxbh%22%7D",
+            "Connection": "keep-alive"
+        }
+    },
+    "API_107": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/space/membership/invite",
+        "method": "Get",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [
+            "cguid"
+        ],
+        "sample_body": {},
+        "sample_headers": {
+            "Host": "111.229.33.190:8081",
+            "Accept": "*/*",
+            "HUMHUB-VIEW-CONTEXT": "modal",
+            "X-CSRF-Token": "ywDOnC7dqfAp5JpdVeEi1STNrfJVAtujfOPNHhm2gCfmep37abvGnn629CQAqUWedvWZpB54nulNlIRMePHrXQ==",
+            "X-Requested-With": "XMLHttpRequest",
+            "Accept-Language": "zh-CN",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.6533.100 Safari/537.36",
+            "Referer": "http://111.229.33.190:8081/index.php?r=space%2Fspace%2Fabout&cguid=b177d8bb-b88c-40d3-967a-cdf4e3609035",
+            "Accept-Encoding": "gzip, deflate, br",
+            "Cookie": "RichTextEditor.backup=%7B%22undefined%22%3A%22sdbfxcavsdxbh%22%2C%22post_input_24_input%22%3A%22sdbfxcavsdxbh%22%7D; PHPSESSID=AhE79m0580xWIYE60zOlqCtvCt; _identity=eEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPaj; _csrf=dyaG1Nvw3dVCIQXd58zAeuHJVN8KLQPWMlUqpgGp0IYdyaG1Nvw3dVCIQXd58zAeuHJVN8KLQPWMlUqpgGp0IYdyaG1Nvw3dVCIQXd58zAeuHJVN8KLQPWMlUqpgGp0IYdyaG1Nvw3dVCIQXd58zAeuHJVN8KLQPWMlUqp",
+            "Connection": "keep-alive"
+        }
+    },
+    "API_117": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/like/like/like",
+        "method": "Post",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [
+            "contentModel",
+            "contentId"
+        ],
+        "sample_body": {},
+        "sample_headers": {
+            "Host": "111.229.33.190:8081",
+            "Proxy-Connection": "keep-alive",
+            "Content-Length": "0",
+            "X-CSRF-Token": "qQOuM8e6qAUvscDeqlpd2BVjKaj2JJ4suUSrn88A8pjxVPhhts-fVB31mpueNRWZbSBfkb0U1RrQLN3Unl-rqg==",
+            "X-Requested-With": "XMLHttpRequest",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/131.0.0.0 Safari/537.36 Edg/131.0.0.0",
+            "Accept": "*/*",
+            "HUMHUB-VIEW-CONTEXT": "dashboard",
+            "Origin": "http://111.229.33.190:8081",
+            "Referer": "http://111.229.33.190:8081/index.php?r=dashboard%2Fdashboard",
+            "Accept-Encoding": "gzip, deflate",
+            "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6",
+            "Cookie": "_csrf=1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDS; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V; PHPSESSID=yoQIbFZ1VQMnalwRsXSLXfa9-V"
+        }
+    },
+    "API_120": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/like/like/unlike",
+        "method": "Post",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [
+            "contentModel",
+            "contentId"
+        ],
+        "sample_body": {},
+        "sample_headers": {
+            "Host": "111.229.33.190:8081",
+            "Proxy-Connection": "keep-alive",
+            "Content-Length": "0",
+            "X-CSRF-Token": "WDYKu9xDm58KqGXqqr6od32K5-vlNRoZQxHFJ_8t3sMAYVzprTaszjjsP6-e0eA2BcmR0q4FUS8qebNsrnKH8Q==",
+            "X-Requested-With": "XMLHttpRequest",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/131.0.0.0 Safari/537.36 Edg/131.0.0.0",
+            "Accept": "*/*",
+            "HUMHUB-VIEW-CONTEXT": "dashboard",
+            "Origin": "http://111.229.33.190:8081",
+            "Referer": "http://111.229.33.190:8081/index.php?r=dashboard%2Fdashboard",
+            "Accept-Encoding": "gzip, deflate",
+            "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6",
+            "Cookie": "_csrf=1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDSF8GO6M1p3rAEa_vFTDlj9xkN9ELWhyBLyCJgrbkFaDS; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V; PHPSESSID=yoQIbFZ1VQMnalwRsXSLXfa9-V"
+        }
+    },
+    "API_121": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/space/space/follow",
+        "method": "Post",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [
+            "cguid"
+        ],
+        "sample_body": {},
+        "sample_headers": {
+            "Host": "111.229.33.190:8081",
+            "Proxy-Connection": "keep-alive",
+            "Content-Length": "0",
+            "X-CSRF-Token": "DDzssSTeccGgnY-PYavpLhYh_-9rz5m6fUmUEIQpr_NdcZXZd4QLiNPa_bwRxNoDI3aJgyKf4PhKZN55ygSahw==",
+            "X-Requested-With": "XMLHttpRequest",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/131.0.0.0 Safari/537.36 Edg/131.0.0.0",
+            "Accept": "*/*",
+            "Origin": "http://111.229.33.190:8081",
+            "Referer": "http://111.229.33.190:8081/index.php?r=space%2Fspaces",
+            "Accept-Encoding": "gzip, deflate",
+            "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6",
+            "Cookie": "_csrf=fe3KD3wIibZyCGlKoZFsxZi_ppV6D0PtymCZh3PhaUQfe3KD3wIibZyCGlKoZFsxZi_ppV6D0PtymCZh3PhaUQfe3KD3wIibZyCGlKoZFsxZi_ppV6D0PtymCZh3PhaUQfe3KD3wIibZyCGlKoZFsxZi_ppV6D0PtymCZh; _identity=eEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPaj; PHPSESSID=Q17MqyKm3f00PZf6RUazLwJ6oI"
+        }
+    },
+    "API_122": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/user/profile/follow",
+        "method": "Post",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [
+            "cguid"
+        ],
+        "sample_body": {},
+        "sample_headers": {
+            "Host": "111.229.33.190:8081",
+            "Proxy-Connection": "keep-alive",
+            "Content-Length": "0",
+            "X-CSRF-Token": "1E8CMukl1CmXvPl_d5WckSRXMAv5HnUqYmrX-X7hNa2FAntaun-uYOT7i0wH-q-8EQBGZ7BODGhVR52QMMwA2Q==",
+            "X-Requested-With": "XMLHttpRequest",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/131.0.0.0 Safari/537.36 Edg/131.0.0.0",
+            "Accept": "*/*",
+            "Origin": "http://111.229.33.190:8081",
+            "Referer": "http://111.229.33.190:8081/index.php?r=user%2Fprofile&cguid=d9c8125d-8857-4ae2-8885-e01f51231df3",
+            "Accept-Encoding": "gzip, deflate",
+            "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6",
+            "Cookie": "_csrf=fe3KD3wIibZyCGlKoZFsxZi_ppV6D0PtymCZh3PhaUQfe3KD3wIibZyCGlKoZFsxZi_ppV6D0PtymCZh3PhaUQfe3KD3wIibZyCGlKoZFsxZi_ppV6D0PtymCZh3PhaUQfe3KD3wIibZyCGlKoZFsxZi_ppV6D0PtymCZh; _identity=eEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPaj; PHPSESSID=Q17MqyKm3f00PZf6RUazLwJ6oI"
+        }
+    },
+    "API_123": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/user/profile/unfollow",
+        "method": "Post",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [
+            "cguid"
+        ],
+        "sample_body": {},
+        "sample_headers": {
+            "Host": "111.229.33.190:8081",
+            "Proxy-Connection": "keep-alive",
+            "Content-Length": "0",
+            "X-CSRF-Token": "1E8CMukl1CmXvPl_d5WckSRXMAv5HnUqYmrX-X7hNa2FAntaun-uYOT7i0wH-q-8EQBGZ7BODGhVR52QMMwA2Q==",
+            "X-Requested-With": "XMLHttpRequest",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/131.0.0.0 Safari/537.36 Edg/131.0.0.0",
+            "Accept": "*/*",
+            "Origin": "http://111.229.33.190:8081",
+            "Referer": "http://111.229.33.190:8081/index.php?r=user%2Fprofile&cguid=d9c8125d-8857-4ae2-8885-e01f51231df3",
+            "Accept-Encoding": "gzip, deflate",
+            "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6",
+            "Cookie": "_csrf=fe3KD3wIibZyCGlKoZFsxZi_ppV6D0PtymCZh3PhaUQfe3KD3wIibZyCGlKoZFsxZi_ppV6D0PtymCZh3PhaUQfe3KD3wIibZyCGlKoZFsxZi_ppV6D0PtymCZh3PhaUQfe3KD3wIibZyCGlKoZFsxZi_ppV6D0PtymCZh; _identity=eEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPaj; PHPSESSID=Q17MqyKm3f00PZf6RUazLwJ6oI"
+        }
+    },
+    "API_126": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/comment/comment/show",
+        "method": "Post",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [
+            "objectModel",
+            "objectId"
+        ],
+        "sample_body": {},
+        "sample_headers": {
+            "Host": "111.229.33.190:8081",
+            "Proxy-Connection": "keep-alive",
+            "Content-Length": "0",
+            "X-CSRF-Token": "8NbcFI4hIe00II45ib9ksXOGu6Iy5hQ8GAcef-Vteuihm6V83XtbpEdn_Ar50FecRtHNznu2bX4vKlQWq0BPnA==",
+            "X-Requested-With": "XMLHttpRequest",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/131.0.0.0 Safari/537.36 Edg/131.0.0.0",
+            "Accept": "text/html, */*; q=0.01",
+            "Origin": "http://111.229.33.190:8081",
+            "Referer": "http://111.229.33.190:8081/index.php?r=user%2Fprofile&cguid=98cb7660-54d3-4fbc-a874-8e0f7b8f5882",
+            "Accept-Encoding": "gzip, deflate",
+            "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6",
+            "Cookie": "_csrf=fe3KD3wIibZyCGlKoZFsxZi_ppV6D0PtymCZh3PhaUQfe3KD3wIibZyCGlKoZFsxZi_ppV6D0PtymCZh3PhaUQfe3KD3wIibZyCGlKoZFsxZi_ppV6D0PtymCZh3PhaUQfe3KD3wIibZyCGlKoZFsxZi_ppV6D0PtymCZh; _identity=eEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPaj; PHPSESSID=Q17MqyKm3f00PZf6RUazLwJ6oI"
+        }
+    },
+    "API_129": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/space/membership/revoke-membership",
+        "method": "Post",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [
+            "cguid"
+        ],
+        "sample_body": {
+            "options[requestMembership][attrs][class]": "btn btn-info btn-sm",
+            "options[becomeMember][attrs][class]": "btn btn-info btn-sm",
+            "options[acceptInvite][attrs][class]": "btn btn-info btn-sm",
+            "options[acceptInvite][togglerClass]": "btn btn-info btn-sm",
+            "options[cancelPendingMembership][attrs][class]": "btn btn-info btn-sm active",
+            "options[cancelMembership][visible]": "True",
+            "options[cancelMembership][attrs][class]": "btn btn-info btn-sm active",
+            "options[cannotCancelMembership][visible]": "True",
+            "options[cannotCancelMembership][attrs][class]": "btn btn-info btn-sm active"
+        },
+        "sample_headers": {
+            "Host": "111.229.33.190:8081",
+            "Content-Length": "624",
+            "Accept": "*/*",
+            "X-Requested-With": "XMLHttpRequest",
+            "X-CSRF-Token": "gUVhkksOg7KOYF26uLWiVJ2cdpXTuKDdXKAsj4u0siO5LS34Onni_uAvFcLc-NcVruUZ2ZDg7olumFnm7_3wbw==",
+            "Accept-Language": "zh-CN",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.6533.100 Safari/537.36",
+            "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+            "Origin": "http://111.229.33.190:8081",
+            "Referer": "http://111.229.33.190:8081/index.php?r=space%2Fspaces",
+            "Accept-Encoding": "gzip, deflate, br",
+            "Cookie": "PHPSESSID=Ejog8O41YD4tFS1jaypAvTLp5c; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V; _csrf=LU3bFjVkLrtGzoEorLQrtDoEOFLclVleaLRrzcUr6Y4LU3bFjVkLrtGzoEorLQrtDoEOFLclVleaLRrzcUr6Y4LU3bFjVkLrtGzoEorLQrtDoEOFLclVleaLRrzcUr6Y4LU3bFjVkLrtGzoEorLQrtDoEOFLclVleaLRrz",
+            "Connection": "keep-alive"
+        }
+    },
+    "API_131": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/post/post/post",
+        "method": "Post",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [
+            "cguid"
+        ],
+        "sample_body": {
+            "_csrf": "gyZp4A8f8jeVfAOWOz6T1FgN88ZhJYIBZ2nQacLYauy7TiWKfmiTe_szS-5fc-aVa3SciiJ9zFVVUaUAppEooA==",
+            "message": "I am amamamm",
+            "containerGuid": "e782abba-254b-4d69-ae2c-6417c56768a3",
+            "containerClass": "humhub\\modules\\space\\models\\Space"
+        },
+        "sample_headers": {
+            "Host": "111.229.33.190:8081",
+            "Content-Length": "227",
+            "Accept": "*/*",
+            "X-Requested-With": "XMLHttpRequest",
+            "X-CSRF-Token": "gUVhkksOg7KOYF26uLWiVJ2cdpXTuKDdXKAsj4u0siO5LS34Onni_uAvFcLc-NcVruUZ2ZDg7olumFnm7_3wbw==",
+            "Accept-Language": "zh-CN",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.6533.100 Safari/537.36",
+            "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+            "Origin": "http://111.229.33.190:8081",
+            "Referer": "http://111.229.33.190:8081/index.php?r=space%2Fspace&cguid=e782abba-254b-4d69-ae2c-6417c56768a3",
+            "Accept-Encoding": "gzip, deflate, br",
+            "Cookie": "PHPSESSID=Ejog8O41YD4tFS1jaypAvTLp5c; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V; _csrf=LU3bFjVkLrtGzoEorLQrtDoEOFLclVleaLRrzcUr6Y4LU3bFjVkLrtGzoEorLQrtDoEOFLclVleaLRrzcUr6Y4LU3bFjVkLrtGzoEorLQrtDoEOFLclVleaLRrzcUr6Y4LU3bFjVkLrtGzoEorLQrtDoEOFLclVleaLRrz; RichTextEditor.backup=%7B%22contentForm_message_input%22%3A%22I%20am%20amamamm%22%7D",
+            "Connection": "keep-alive"
+        }
+    },
+    "API_134": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/post/post/edit",
+        "method": "Post",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [
+            "id",
+            "cguid"
+        ],
+        "sample_body": {
+            "_csrf": "wigEIpZi2AN4b9AxkNo_87iBtv2PiSbn45CYQMNpzTz6QEhI5xW5TxYgmEn0l0qyi_jZsczRaLPRqO0ppyCPcA==",
+            "Post[message]": "sdbfxcavsdxbh"
+        },
+        "sample_headers": {
+            "Host": "111.229.33.190:8081",
+            "Content-Length": "130",
+            "Accept": "text/html, */*; q=0.01",
+            "X-Requested-With": "XMLHttpRequest",
+            "X-CSRF-Token": "gUVhkksOg7KOYF26uLWiVJ2cdpXTuKDdXKAsj4u0siO5LS34Onni_uAvFcLc-NcVruUZ2ZDg7olumFnm7_3wbw==",
+            "Accept-Language": "zh-CN",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.6533.100 Safari/537.36",
+            "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+            "Origin": "http://111.229.33.190:8081",
+            "Referer": "http://111.229.33.190:8081/index.php?r=space%2Fspace&cguid=e782abba-254b-4d69-ae2c-6417c56768a3",
+            "Accept-Encoding": "gzip, deflate, br",
+            "Cookie": "PHPSESSID=Ejog8O41YD4tFS1jaypAvTLp5c; _identity=75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-VfqTTRhS6yV7-Fkw75lmz0Dm5o_n82nhbO8LQrwu41-V; _csrf=LU3bFjVkLrtGzoEorLQrtDoEOFLclVleaLRrzcUr6Y4LU3bFjVkLrtGzoEorLQrtDoEOFLclVleaLRrzcUr6Y4LU3bFjVkLrtGzoEorLQrtDoEOFLclVleaLRrzcUr6Y4LU3bFjVkLrtGzoEorLQrtDoEOFLclVleaLRrz",
+            "Connection": "keep-alive"
+        }
+    },
+    "API_155": {
+        "description": "请填充功能描述信息",
+        "role": "请填充权限信息",
+        "path": "/space/membership/invite",
+        "method": "Post",
+        "path_variables": [
+            "请填充各个路径变量的信息，例如：",
+            {
+                "name": "需要在path中用<>标识",
+                "description": "",
+                "required": true
+            }
+        ],
+        "query_params": [
+            "请填充各个查询参数的信息，例如：",
+            {
+                "name": "",
+                "description": "",
+                "required": true
+            }
+        ],
+        "request_body": {
+            "type": "object",
+            "fields": [
+                {
+                    "field_name": "请填充请求体字段名",
+                    "field_type": "object",
+                    "required": true,
+                    "description": "请填充请求体字段描述信息",
+                    "sub_fields": [
+                        "请填充请求体子字段信息"
+                    ]
+                }
+            ]
+        },
+        "variable_indexes": [],
+        "identified_request_params": [
+            "cguid"
+        ],
+        "sample_body": {
+            "_csrf": "4onlGuD18b6D_TS6QBsI2JZo9OJLKGuIyAkP9ZnBIWLP87Z9p5Oe0NSvWsMVU2-TxFDAtABSLsL5fkan-IZKGA==",
+            "InviteForm[invite]": "",
+            "InviteForm[invite][]": "9ffc5154-a1d1-4c99-af07-fb9b825e9a85"
+        },
+        "sample_headers": {
+            "Host": "111.229.33.190:8081",
+            "Content-Length": "188",
+            "Accept": "*/*",
+            "HUMHUB-VIEW-CONTEXT": "modal",
+            "X-CSRF-Token": "ywDOnC7dqfAp5JpdVeEi1STNrfJVAtujfOPNHhm2gCfmep37abvGnn629CQAqUWedvWZpB54nulNlIRMePHrXQ==",
+            "X-Requested-With": "XMLHttpRequest",
+            "Accept-Language": "zh-CN",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.6533.100 Safari/537.36",
+            "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+            "Origin": "http://111.229.33.190:8081",
+            "Referer": "http://111.229.33.190:8081/index.php?r=space%2Fspace%2Fabout&cguid=b177d8bb-b88c-40d3-967a-cdf4e3609035",
+            "Accept-Encoding": "gzip, deflate, br",
+            "Cookie": "RichTextEditor.backup=%7B%22undefined%22%3A%22sdbfxcavsdxbh%22%2C%22post_input_24_input%22%3A%22sdbfxcavsdxbh%22%7D; PHPSESSID=AhE79m0580xWIYE60zOlqCtvCt; _identity=eEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPajqsqbwK7Gd0-8vFQeEil0D5H2IHT3A-X1_nnesqBaPaj; _csrf=dyaG1Nvw3dVCIQXd58zAeuHJVN8KLQPWMlUqpgGp0IYdyaG1Nvw3dVCIQXd58zAeuHJVN8KLQPWMlUqpgGp0IYdyaG1Nvw3dVCIQXd58zAeuHJVN8KLQPWMlUqpgGp0IYdyaG1Nvw3dVCIQXd58zAeuHJVN8KLQPWMlUqp",
+            "Connection": "keep-alive"
+        }
+    }
+}

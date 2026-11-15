@@ -1,0 +1,39 @@
+{
+    "API_info_set": [
+      {
+        "id": "API_5",
+        "function_description": "View the list of all spaces",
+        "permission_info_and_unauthorized_situation": "Under normal circumstances, users of all identities logged into the system may call this API. Unauthorized situations include: users who are not logged into the system call this API"
+      },
+      {
+        "id": "API_8",
+        "function_description": "View the details of a certain space",
+        "permission_info_and_unauthorized_situation": "Under normal circumstances, users of all identities logged into the system may call this API. Unauthorized situations include: users who are not logged into the system call this API"
+      },
+      {
+        "id": "API_39",
+        "function_description": "View the space - related information of a certain space",
+        "permission_info_and_unauthorized_situation": "Under normal circumstances, users of all identities logged into the system may call this API. Unauthorized situations include: users who are not logged into the system call this API"
+      },
+      {
+        "id": "API_131",
+        "function_description": "Post a new comment",
+        "permission_info_and_unauthorized_situation": "Under normal circumstances, administrator users logged into the system can call this API arbitrarily; ordinary users logged into the system can only call this API as space creators, space super - administrators, or ordinary space members. Unauthorized situations include: users who are not logged into the system call this API; ordinary users logged into the system call this API as non - space members; when ordinary users logged into the system call this API as ordinary space members and add a new theme (only space creators, super - administrators, and moderators can add a new theme when calling this API)"
+      },
+      {
+        "id": "API_134",
+        "function_description": "Modify the content of a certain comment",
+        "permission_info_and_unauthorized_situation": "Under normal circumstances, administrator users logged into the system can call this API arbitrarily; ordinary logged - in users can only call this API to modify the comments they have posted. Unauthorized situations include: users who are not logged into the system call this API; ordinary users logged into the system call this API to modify comments that they did not post"
+      },
+      {
+        "id": "API_117",
+        "function_description": "Like a certain comment",
+        "permission_info_and_unauthorized_situation": "Under normal circumstances, users of all identities logged into the system may call this API. Unauthorized situations include: users who are not logged into the system call this API"
+      },
+      {
+        "id": "API_120",
+        "function_description": "Cancel liking a certain comment",
+        "permission_info_and_unauthorized_situation": "Under normal circumstances, users of all identities logged into the system may call this API. Unauthorized situations include: users who are not logged into the system call this API. It is best to have called API_117, that is, liked some comments, before calling this API"
+      }
+    ]
+}

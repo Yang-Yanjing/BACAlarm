@@ -1,0 +1,74 @@
+{
+  "platform": "Humhub",
+  "description": "The APIs in this APISet of the Humhub social networking platform focus on user - related operations and user interaction. For user account management, both admins and ordinary users can access various account editing pages, but with different scopes: admins can access all users' editing pages, while ordinary users can only view and manage their own. This includes viewing the basic editing page, the setting editing page, the username editing page, and the email editing page, with specific preconditions for navigating between these pages. Additionally, logged - in users, whether admins or ordinary users, can view the list of all people on the platform. From the people list page, they can perform interaction operations such as following and unfollowing other users.",
+  "roles": [
+    "admin",
+    "ordinary_user",
+    "unlogged_in_user"
+  ],
+  "apis": [
+    {
+      "api_id": "API_2",
+      "name": "ViewUserEditingPage",
+      "description": "Users view the basic editing page of their own accounts",
+      "access_control": "Admins can always use, ordinary users can only view their own",
+      "preconditions": "None",
+      "postconditions": "On the basic editing page",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_13",
+      "name": "ViewSettingEditingPage",
+      "description": "Users view the setting editing page of their own accounts",
+      "access_control": "Admins can always use, ordinary users can only view their own",
+      "preconditions": "On the basic editing page",
+      "postconditions": "On the setting editing page",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_14",
+      "name": "ViewUnameEditingPage",
+      "description": "Users access the username editing page of their own accounts",
+      "access_control": "Admins can always use, ordinary users can only view their own",
+      "preconditions": "On the basic editing page or on the email editing page",
+      "postconditions": "On the uname editing page",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_15",
+      "name": "ViewEmailEditingPage",
+      "description": "Users access the email editing page of their own accounts",
+      "access_control": "Admins can always use, ordinary users can only view their own",
+      "preconditions": "On the basic editing page or on the uname editing page",
+      "postconditions": "On the email editing page",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_6",
+      "name": "ViewPeopleList",
+      "description": "View the list of all people on the platform",
+      "access_control": "Logged-in users (admin or ordinary_user)",
+      "preconditions": "None",
+      "postconditions": "On the people list page",
+      "category": "Read"
+    },
+    {
+      "api_id": "API_122",
+      "name": "FollowUser",
+      "description": "Follow a certain user",
+      "access_control": "Logged-in users (admin or ordinary_user)",
+      "preconditions": "On the people list page",
+      "postconditions": "On the people list page",
+      "category": "Interaction"
+    },
+    {
+      "api_id": "API_123",
+      "name": "UnfollowUser",
+      "description": "Unfollow a certain user",
+      "access_control": "Logged-in users (admin or ordinary_user)",
+      "preconditions": "On the people list page",
+      "postconditions": "On the people list page",
+      "category": "Interaction"
+    }
+  ]
+}

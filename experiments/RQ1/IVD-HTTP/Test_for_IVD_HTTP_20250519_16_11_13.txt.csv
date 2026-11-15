@@ -1,0 +1,240 @@
+APISet1_Malicious
+acc=0.752 f1=0.0 mcc=-0.1389 auc=0.4178 p=0.0 r=0.0 
+               precision    recall  f1-score   support
+
+           0     0.8826    0.8356    0.8584       450
+           1     0.0000    0.0000    0.0000        50
+
+    accuracy                         0.7520       500
+   macro avg     0.4413    0.4178    0.4292       500
+weighted avg     0.7944    0.7520    0.7726       500
+
+
+APISet1_Exploited
+acc=0.3429 f1=0.0 mcc=-0.4862 auc=0.24 p=0.0 r=0.0 
+               precision    recall  f1-score   support
+
+           0     0.5455    0.4800    0.5106        50
+           1     0.0000    0.0000    0.0000        20
+
+    accuracy                         0.3429        70
+   macro avg     0.2727    0.2400    0.2553        70
+weighted avg     0.3896    0.3429    0.3647        70
+
+
+APISet2_Malicious
+acc=0.778 f1=0.4 mcc=0.3529 auc=0.7611 p=0.2741 r=0.74 
+               precision    recall  f1-score   support
+
+           0     0.9644    0.7822    0.8638       450
+           1     0.2741    0.7400    0.4000        50
+
+    accuracy                         0.7780       500
+   macro avg     0.6192    0.7611    0.6319       500
+weighted avg     0.8954    0.7780    0.8174       500
+
+
+APISet2_Exploited
+acc=0.3286 f1=0.4337 mcc=0.0 auc=0.5 p=0.2857 r=0.9 
+               precision    recall  f1-score   support
+
+           0     0.7143    0.1000    0.1754        50
+           1     0.2857    0.9000    0.4337        20
+
+    accuracy                         0.3286        70
+   macro avg     0.5000    0.5000    0.3046        70
+weighted avg     0.5918    0.3286    0.2492        70
+
+
+APISet3_Malicious
+acc=0.806 f1=0.1101 mcc=0.0021 auc=0.5011 p=0.1017 r=0.12 
+               precision    recall  f1-score   support
+
+           0     0.9002    0.8822    0.8911       450
+           1     0.1017    0.1200    0.1101        50
+
+    accuracy                         0.8060       500
+   macro avg     0.5010    0.5011    0.5006       500
+weighted avg     0.8204    0.8060    0.8130       500
+
+
+APISet3_Exploited
+acc=0.6857 f1=0.2667 mcc=0.1033 auc=0.54 p=0.4 r=0.2 
+               precision    recall  f1-score   support
+
+           0     0.7333    0.8800    0.8000        50
+           1     0.4000    0.2000    0.2667        20
+
+    accuracy                         0.6857        70
+   macro avg     0.5667    0.5400    0.5333        70
+weighted avg     0.6381    0.6857    0.6476        70
+
+
+APISet4_Malicious
+acc=0.72 f1=0.1667 mcc=0.0345 auc=0.5244 p=0.1186 r=0.28 
+               precision    recall  f1-score   support
+
+           0     0.9058    0.7689    0.8317       450
+           1     0.1186    0.2800    0.1667        50
+
+    accuracy                         0.7200       500
+   macro avg     0.5122    0.5244    0.4992       500
+weighted avg     0.8270    0.7200    0.7652       500
+
+
+APISet4_Exploited
+acc=0.6714 f1=0.3784 mcc=0.158 auc=0.575 p=0.4118 r=0.35 
+               precision    recall  f1-score   support
+
+           0     0.7547    0.8000    0.7767        50
+           1     0.4118    0.3500    0.3784        20
+
+    accuracy                         0.6714        70
+   macro avg     0.5832    0.5750    0.5775        70
+weighted avg     0.6567    0.6714    0.6629        70
+
+
+APISet5_Malicious
+acc=0.886 f1=0.6014 mcc=0.5774 auc=0.8744 p=0.4624 r=0.86 
+               precision    recall  f1-score   support
+
+           0     0.9828    0.8889    0.9335       450
+           1     0.4624    0.8600    0.6014        50
+
+    accuracy                         0.8860       500
+   macro avg     0.7226    0.8744    0.7674       500
+weighted avg     0.9308    0.8860    0.9003       500
+
+
+APISet5_Exploited
+acc=0.8857 f1=0.8182 mcc=0.7424 auc=0.89 p=0.75 r=0.9 
+               precision    recall  f1-score   support
+
+           0     0.9565    0.8800    0.9167        50
+           1     0.7500    0.9000    0.8182        20
+
+    accuracy                         0.8857        70
+   macro avg     0.8533    0.8900    0.8674        70
+weighted avg     0.8975    0.8857    0.8885        70
+
+
+APISet6_Malicious
+acc=0.182 f1=0.1965 mcc=0.0996 auc=0.5456 p=0.1089 r=1.0 
+               precision    recall  f1-score   support
+
+           0     1.0000    0.0911    0.1670       450
+           1     0.1089    1.0000    0.1965        50
+
+    accuracy                         0.1820       500
+   macro avg     0.5545    0.5456    0.1817       500
+weighted avg     0.9109    0.1820    0.1700       500
+
+
+APISet6_Exploited
+acc=0.8714 f1=0.8163 mcc=0.752 auc=0.91 p=0.6897 r=1.0 
+               precision    recall  f1-score   support
+
+           0     1.0000    0.8200    0.9011        50
+           1     0.6897    1.0000    0.8163        20
+
+    accuracy                         0.8714        70
+   macro avg     0.8448    0.9100    0.8587        70
+weighted avg     0.9113    0.8714    0.8769        70
+
+
+APISet7_Malicious
+acc=0.2857 f1=0.4444 mcc=0.0 auc=0.5 p=0.2857 r=1.0 
+               precision    recall  f1-score   support
+
+           0     0.0000    0.0000    0.0000       150
+           1     0.2857    1.0000    0.4444        60
+
+    accuracy                         0.2857       210
+   macro avg     0.1429    0.5000    0.2222       210
+weighted avg     0.0816    0.2857    0.1270       210
+
+
+APISet7_Exploited
+acc=0.2857 f1=0.4444 mcc=0.0 auc=0.5 p=0.2857 r=1.0 
+               precision    recall  f1-score   support
+
+           0     0.0000    0.0000    0.0000        50
+           1     0.2857    1.0000    0.4444        20
+
+    accuracy                         0.2857        70
+   macro avg     0.1429    0.5000    0.2222        70
+weighted avg     0.0816    0.2857    0.1270        70
+
+
+APISet8_Malicious
+acc=0.1 f1=0.1818 mcc=0.0 auc=0.5 p=0.1 r=1.0 
+               precision    recall  f1-score   support
+
+           0     0.0000    0.0000    0.0000       450
+           1     0.1000    1.0000    0.1818        50
+
+    accuracy                         0.1000       500
+   macro avg     0.0500    0.5000    0.0909       500
+weighted avg     0.0100    0.1000    0.0182       500
+
+
+APISet8_Exploited
+acc=0.2857 f1=0.4444 mcc=0.0 auc=0.5 p=0.2857 r=1.0 
+               precision    recall  f1-score   support
+
+           0     0.0000    0.0000    0.0000        50
+           1     0.2857    1.0000    0.4444        20
+
+    accuracy                         0.2857        70
+   macro avg     0.1429    0.5000    0.2222        70
+weighted avg     0.0816    0.2857    0.1270        70
+
+
+APISet9_Malicious
+acc=0.102 f1=0.1821 mcc=0.0149 auc=0.5011 p=0.1002 r=1.0 
+               precision    recall  f1-score   support
+
+           0     1.0000    0.0022    0.0044       450
+           1     0.1002    1.0000    0.1821        50
+
+    accuracy                         0.1020       500
+   macro avg     0.5501    0.5011    0.0933       500
+weighted avg     0.9100    0.1020    0.0222       500
+
+
+APISet9_Exploited
+acc=0.2857 f1=0.4444 mcc=0.0 auc=0.5 p=0.2857 r=1.0 
+               precision    recall  f1-score   support
+
+           0     0.0000    0.0000    0.0000        50
+           1     0.2857    1.0000    0.4444        20
+
+    accuracy                         0.2857        70
+   macro avg     0.1429    0.5000    0.2222        70
+weighted avg     0.0816    0.2857    0.1270        70
+
+
+APISet10_Malicious
+acc=0.1 f1=0.1818 mcc=0.0 auc=0.5 p=0.1 r=1.0 
+               precision    recall  f1-score   support
+
+           0     0.0000    0.0000    0.0000       450
+           1     0.1000    1.0000    0.1818        50
+
+    accuracy                         0.1000       500
+   macro avg     0.0500    0.5000    0.0909       500
+weighted avg     0.0100    0.1000    0.0182       500
+
+
+APISet10_Exploited
+acc=0.2857 f1=0.4444 mcc=0.0 auc=0.5 p=0.2857 r=1.0 
+               precision    recall  f1-score   support
+
+           0     0.0000    0.0000    0.0000        50
+           1     0.2857    1.0000    0.4444        20
+
+    accuracy                         0.2857        70
+   macro avg     0.1429    0.5000    0.2222        70
+weighted avg     0.0816    0.2857    0.1270        70
+
+
